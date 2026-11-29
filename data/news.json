@@ -1,7 +1,57 @@
 {
   "status": "success",
-  "totalResults": 9,
+  "totalResults": 10,
   "articles": [
+    {
+      "title": "Black Friday PS5 deals you can still snag — save on DualSense controllers and games - Tom's Guide",
+      "source": {
+        "name": "Tom's Guide"
+      },
+      "description": "The best PS5 Black Friday deals for every budget...",
+      "url": "https://www.tomsguide.com/gaming/playstation/black-friday-ps5-deals-you-can-still-snag-save-on-dualsense-controllers-and-games",
+      "publishedAt": "2026-11-28T02:26:22Z",
+      "processed_at": "2026-11-29T02:52:18.564206+00:00"
+    },
+    {
+      "title": "Switch 2 Black Friday deals LIVE! Get $50 off console bundles, top Nintendo games from $9 and 50% off accessories with these last-minute deals - Tom's Guide",
+      "source": {
+        "name": "Tom's Guide"
+      },
+      "description": "I'm hand-picking today's best Nintendo Switch Black Friday deals...",
+      "url": "https://www.tomsguide.com/live/news/best-nintendo-switch-2-black-friday-deals-live-november-27-2026",
+      "publishedAt": "2026-11-28T00:43:29Z",
+      "processed_at": "2026-11-29T02:52:18.564206+00:00"
+    },
+    {
+      "title": "The 25 best gaming deals we’ve found so far for Black Friday - The Verge",
+      "source": {
+        "name": "The Verge"
+      },
+      "description": "Our team has been dredging the best gaming deals this Black Friday, including consoles, games, contr...",
+      "url": "https://www.theverge.com/gadgets/1042951/best-black-friday-gaming-deals-ps5-nintendo-2026-sale",
+      "publishedAt": "2026-11-27T21:50:00Z",
+      "processed_at": "2026-11-29T02:52:18.564206+00:00"
+    },
+    {
+      "title": "The Best Black Friday iPhone Deals Still Available - MacRumors",
+      "source": {
+        "name": "MacRumors"
+      },
+      "description": "Cellular carriers have always offered big savings on the newest iPhone models during the holidays, a...",
+      "url": "https://www.macrumors.com/2026/11/27/best-black-friday-iphone-deals-2026/",
+      "publishedAt": "2026-11-27T21:42:34Z",
+      "processed_at": "2026-11-29T02:52:18.564206+00:00"
+    },
+    {
+      "title": "‘GTA VI’ release has swept PlayStation 5 off the shelves worldwide - The Washington Post",
+      "source": {
+        "name": "The Washington Post"
+      },
+      "description": "The highly anticipated game landed in an already strained market, where console manufacturers have b...",
+      "url": "https://www.washingtonpost.com/world/2026/11/27/gta-vi-release-has-swept-playstation-5-off-shelves-worldwide/",
+      "publishedAt": "2026-11-27T19:50:41Z",
+      "processed_at": "2026-11-29T02:52:18.564206+00:00"
+    },
     {
       "title": "I’ve tested most Dyson products. These are the best Dyson Black Friday deals to grab - CNN",
       "source": {
@@ -10,90 +60,50 @@
       "description": "From hair tools to cordless vacuums, many Dyson products are on sale this Black Friday. I found the ...",
       "url": "https://www.cnn.com/cnn-underscored/deals/dyson-black-friday-deals-2026-11-27",
       "publishedAt": "2026-11-27T19:30:00Z",
-      "processed_at": "2026-11-28T21:37:23.445381+00:00"
+      "processed_at": "2026-11-29T02:52:18.564206+00:00"
     },
     {
-      "title": "We Got GTA 6 Online Before GTA 6 Online - TechPowerUp",
-      "source": {
-        "name": "Techpowerup.com"
-      },
-      "description": "Progress on GTA 6 PC ports is being made at an astonishing pace, mainly thanks to AI models doing mo...",
-      "url": "https://www.techpowerup.com/355274/we-got-gta-6-online-before-gta-6-online",
-      "publishedAt": "2026-11-27T18:38:27Z",
-      "processed_at": "2026-11-28T21:37:23.445381+00:00"
-    },
-    {
-      "title": "Site News: Nintendo Life's Black Friday Sale - Nintendo Life",
-      "source": {
-        "name": "Nintendo Life"
-      },
-      "description": "Support us with 10% off...",
-      "url": "https://www.nintendolife.com/news/2026/11/site-news-nintendo-lifes-black-friday-sale",
-      "publishedAt": "2026-11-27T18:00:00Z",
-      "processed_at": "2026-11-28T21:37:23.445381+00:00"
-    },
-    {
-      "title": "The 50+ Best Apple Black Friday Deals on AirPods, iPads, MacBooks, and More - MacRumors",
-      "source": {
-        "name": "MacRumors"
-      },
-      "description": "Black Friday is in full swing, and now is the best time of the year to shop online for great deals. ...",
-      "url": "https://www.macrumors.com/2026/11/26/50-best-apple-black-friday-deals/",
-      "publishedAt": "2026-11-27T17:31:17Z",
-      "processed_at": "2026-11-28T21:37:23.445381+00:00"
-    },
-    {
-      "title": "‘GTA 6’ Is Already One Of The Best-Selling Games Ever, Report Says - Forbes",
-      "source": {
-        "name": "Forbes"
-      },
-      "description": "",
-      "url": "https://www.forbes.com/sites/paultassi/2026/11/27/gta-6-is-already-one-of-the-best-selling-games-ever-says-report/",
-      "publishedAt": "2026-11-27T17:06:04Z",
-      "processed_at": "2026-11-28T21:37:23.445381+00:00"
-    },
-    {
-      "title": "Like clockwork, the Pixel 11 is a way better buy after a few months [Video] - 9to5Google",
-      "source": {
-        "name": "9to5google.com"
-      },
-      "description": "As we all know, with price drops and some months on from launch, the Pixel 11 is an even better buy ...",
-      "url": "http://9to5google.com/2026/11/27/like-clockwork-the-pixel-11-is-a-way-better-buy-after-a-few-months-video/",
-      "publishedAt": "2026-11-27T16:45:00Z",
-      "processed_at": "2026-11-28T21:37:23.445381+00:00"
-    },
-    {
-      "title": "We’ve Found 10 Excellent Game Deals for $20 or Less in Black Friday Sales - IGN",
-      "source": {
-        "name": "IGN"
-      },
-      "description": "Black Friday sales are full of video game deals this year, but we've narrowed down 10 of the best th...",
-      "url": "https://www.ign.com/articles/excellent-game-deals-for-20-dollars-or-less-in-black-friday-sales",
-      "publishedAt": "2026-11-27T15:44:29Z",
-      "processed_at": "2026-11-28T21:37:23.445381+00:00"
-    },
-    {
-      "title": "I’ve found the 9 best Black Friday gaming laptop deals with up to $1,200 off Asus, Lenovo, Alienware, HP and more - Tom's Guide",
-      "source": {
-        "name": "Tom's Guide"
-      },
-      "description": "Some of the best gaming laptop deals happening today on Black Friday...",
-      "url": "https://www.tomsguide.com/computing/gaming-laptops/black-friday-gaming-laptop-deals-november-27-2026",
-      "publishedAt": "2026-11-27T15:40:06Z",
-      "processed_at": "2026-11-28T21:37:23.445381+00:00"
-    },
-    {
-      "title": "If you're not using Auto Drive and Cinematic Camera in GTA 6, you're missing out on some of the best experiences in the game (and a cheeky, free 'fast travel' alternative, too) - Eurogamer.net",
+      "title": "Yooka-Laylee studio explains upcoming Definitive Edition's absence on Xbox to 'frustrated' fans - Eurogamer.net",
       "source": {
         "name": "Eurogamer.net"
       },
-      "description": "The cinematic camera, buried in GTA 6's settings a little bit, may be one of the game's best-kept se...",
-      "url": "https://www.eurogamer.net/gta-6-cinematic-camera-hidden-gem",
-      "publishedAt": "2026-11-27T14:43:00Z",
-      "processed_at": "2026-11-28T21:37:23.445381+00:00"
+      "description": "Yooka-Laylee and the Impossible Lair: Definitive Edition is skipping Xbox Series X/S, and the studio...",
+      "url": "https://www.eurogamer.net/yooka-laylee-skipping-xbox-costs",
+      "publishedAt": "2026-11-27T19:08:10Z",
+      "processed_at": "2026-11-29T02:52:18.564206+00:00"
+    },
+    {
+      "title": "Anker’s 100W universal travel charger is down to $60, its lowest price yet - The Verge",
+      "source": {
+        "name": "The Verge"
+      },
+      "description": "This discounted travel charger from Anker will keep all of your devices topped up on your next vacat...",
+      "url": "https://www.theverge.com/gadgets/1041006/anker-100w-universal-travel-charger-black-friday-deal-sale",
+      "publishedAt": "2026-11-27T18:30:00Z",
+      "processed_at": "2026-11-29T02:52:18.564206+00:00"
+    },
+    {
+      "title": "GTA 6 PC Port Takes a Massive Leap Forward in Just Days - Polygon.com",
+      "source": {
+        "name": "Polygon"
+      },
+      "description": "GTA 6's ongoing PC port progress is unrecognizable after just a few days, with some builds including...",
+      "url": "https://www.polygon.com/gta-6-pc-port-update-progress-unofficial-cyberleek-leak/",
+      "publishedAt": "2026-11-27T17:44:33Z",
+      "processed_at": "2026-11-29T02:52:18.564206+00:00"
+    },
+    {
+      "title": "Ford hits the ground running toward its next Le Mans adventure - RACER - Racing News",
+      "source": {
+        "name": "RACER"
+      },
+      "description": "",
+      "url": "https://racer.com/2026/11/27/ford-hits-the-ground-running-toward-its-next-le-mans-adventure",
+      "publishedAt": "2026-11-27T17:40:00Z",
+      "processed_at": "2026-11-29T02:52:18.564206+00:00"
     }
   ],
-  "lastUpdated": "2026-11-28T21:37:23.445445+00:00",
+  "lastUpdated": "2026-11-29T02:52:18.564278+00:00",
   "source": "NewsAPI",
   "metadata": {
     "processed_by": "GitHub Actions",
