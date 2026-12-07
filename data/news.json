@@ -1,109 +1,99 @@
 {
   "status": "success",
-  "totalResults": 10,
+  "totalResults": 9,
   "articles": [
     {
-      "title": "Grand Theft Auto 6's Biggest Open World Upgrade + What It Means For GTA 6 Online - Digital Foundry",
+      "title": "Fortnite Performance Evaluation in NA East: Event 1 Event 1 Round 1 - Fortnite Tracker",
       "source": {
-        "name": "Digitalfoundry.net"
-      },
-      "description": "Nice city....",
-      "url": "https://www.digitalfoundry.net/features/grand-theft-auto-6s-biggest-open-world-upgrade-plus-what-it-means-for-gta-6-online",
-      "publishedAt": "2026-12-05T15:00:00Z",
-      "processed_at": "2026-12-06T18:39:32.313067+00:00"
-    },
-    {
-      "title": "How To Break Up Lucia And Jason In ‘GTA 6’ For A Totally Different Game - Forbes",
-      "source": {
-        "name": "Forbes"
+        "name": "Fortnite Tracker"
       },
       "description": "",
-      "url": "https://www.forbes.com/sites/paultassi/2026/12/05/how-to-break-up-lucia-and-jason-in-gta-6-for-a-totally-different-game/",
-      "publishedAt": "2026-12-05T14:21:54Z",
-      "processed_at": "2026-12-06T18:39:32.313067+00:00"
+      "url": "https://fortnitetracker.com/events/epicgames_S44_PerformanceEvaluationTrios_NAE",
+      "publishedAt": "2026-12-05T21:09:15Z",
+      "processed_at": "2026-12-07T01:00:55.303949+00:00"
     },
     {
-      "title": "BasicClips is a great new app for saving almost anything - The Verge",
+      "title": "Fortnite Infinite Season 1: New Map, Battle Pass, Weapons, and More - Fortnite Tracker",
+      "source": {
+        "name": "Google News"
+      },
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9naFZ0MmJwMGZxMXE5ZHdiXzdGZWFTVWtUSHFXWTh1TEUyUHFsa1U4elY2allDVEd6MEpvQV8zaGxiWGlKd0ROeHo5NGZ2WmF4QVRFTGdLSDVQb1RKb0F3UWN4V2lYTXVxcnZBNS1QTFhxWlBhRVE?oc=5",
+      "publishedAt": "2026-12-05T20:47:52Z",
+      "processed_at": "2026-12-07T01:00:55.303949+00:00"
+    },
+    {
+      "title": "Atlus explains why Persona 4 Revival is coming later on Nintendo Switch 2 - Nintendo Everything",
+      "source": {
+        "name": "Nintendoeverything.com"
+      },
+      "description": "Atlus has shared a few words about why we’re getting Persona 4 Revival a bit later on Nintendo Switc...",
+      "url": "https://nintendoeverything.com/atlus-explains-why-persona-4-revival-is-coming-later-on-nintendo-switch-2/",
+      "publishedAt": "2026-12-05T20:24:24Z",
+      "processed_at": "2026-12-07T01:00:55.303949+00:00"
+    },
+    {
+      "title": "Saturday Pre-orders – Head behind enemy lines on Armageddon - Warhammer Community",
+      "source": {
+        "name": "Warhammer-community.com"
+      },
+      "description": "Grab new Kill Team pre-orders and a selection of classic kits....",
+      "url": "https://www.warhammer-community.com/articles/ol3lyoln/saturday-pre-orders-head-behind-enemy-lines-on-armageddon",
+      "publishedAt": "2026-12-05T17:56:57Z",
+      "processed_at": "2026-12-07T01:00:55.303949+00:00"
+    },
+    {
+      "title": "New Apple Watch Listens to Every Intimate Conversation and Feeds It to AI - Futurism",
+      "source": {
+        "name": "Futurism"
+      },
+      "description": "Apple released two controversial features that allow its latest generation of Apple Watches to recor...",
+      "url": "https://futurism.com/future-society/new-apple-watch-listens-every-conversation-ai",
+      "publishedAt": "2026-12-05T16:49:00Z",
+      "processed_at": "2026-12-07T01:00:55.303949+00:00"
+    },
+    {
+      "title": "Apple Wallet Driver's Licenses Coming to These U.S. States - MacRumors",
+      "source": {
+        "name": "MacRumors"
+      },
+      "description": "Starting next year, residents of Connecticut will be able to add their driver's license or state ID ...",
+      "url": "https://www.macrumors.com/2026/12/05/apple-wallet-ids-coming-to-these-states/",
+      "publishedAt": "2026-12-05T16:20:00Z",
+      "processed_at": "2026-12-07T01:00:55.303949+00:00"
+    },
+    {
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google - The Verge",
       "source": {
         "name": "The Verge"
       },
-      "description": "Plus: Ray Gunn, Cliff Booth, Kagi Mail, and more in this week’s Installer newsletter....",
-      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-      "publishedAt": "2026-12-05T13:00:00Z",
-      "processed_at": "2026-12-06T18:39:32.313067+00:00"
+      "description": "Charl Laubscher, one of the minds behind Telepathic Instruments’ viral Orchid Synth, shares the best...",
+      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "publishedAt": "2026-12-05T16:00:00Z",
+      "processed_at": "2026-12-07T01:00:55.303949+00:00"
     },
     {
-      "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed - WIRED",
-      "source": {
-        "name": "Wired"
-      },
-      "description": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit fo...",
-      "url": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
-      "publishedAt": "2026-12-05T11:30:00Z",
-      "processed_at": "2026-12-06T18:39:32.313067+00:00"
-    },
-    {
-      "title": "Galaxy S27 Ultra could get an iPhone 18 Pro-matching display upgrade, but Signature 27 is miles ahead - PhoneArena",
-      "source": {
-        "name": "PhoneArena"
-      },
-      "description": "",
-      "url": "https://www.phonearena.com/news/s27-ultra-peak-brightness_id185375",
-      "publishedAt": "2026-12-05T10:19:21Z",
-      "processed_at": "2026-12-06T18:39:32.313067+00:00"
-    },
-    {
-      "title": "GTA 6 Online will be released in May 2027 and will be sold separately for $40. - GameGPU",
-      "source": {
-        "name": "Gamegpu.com"
-      },
-      "description": "New details about Rockstar Games' GTA 6 Online multiplayer mode have surfaced online. According to f...",
-      "url": "https://en.gamegpu.com/news/igry/gta-6-online-vyjdet-v-mae-2027-goda-i-budet-prodavatsya-otdelno-za-usd40",
-      "publishedAt": "2026-12-05T09:55:14Z",
-      "processed_at": "2026-12-06T18:39:32.313067+00:00"
-    },
-    {
-      "title": "APOD: 2026 December 5 - MESSENGER's First Day - NASA Science (.gov)",
-      "source": {
-        "name": "NASA"
-      },
-      "description": "",
-      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-      "publishedAt": "2026-12-05T05:05:00Z",
-      "processed_at": "2026-12-06T18:39:32.313067+00:00"
-    },
-    {
-      "title": "Exclusive | A James Bond-Themed Mansion Sets Delray Beach Price Record at Nearly $60 Million - WSJ",
-      "source": {
-        "name": "The Wall Street Journal"
-      },
-      "description": "",
-      "url": "https://www.wsj.com/real-estate/luxury-homes/james-bond-mansion-delray-beach-fl-17d631e7",
-      "publishedAt": "2026-12-05T01:30:57Z",
-      "processed_at": "2026-12-06T18:39:32.313067+00:00"
-    },
-    {
-      "title": "Ubisoft Won't Offer Rayman Origins: Enhanced Edition Separately - Nintendo Life",
+      "title": "Poll: A Question For Zelda: Ocarina Of Time Newbies Who Have Now Finished The Game - Nintendo Life",
       "source": {
         "name": "Nintendo Life"
       },
-      "description": "\"For now we wanted to make it only available to Retold\"...",
-      "url": "https://www.nintendolife.com/news/2026/12/ubisoft-wont-offer-rayman-origins-enhanced-edition-separately",
-      "publishedAt": "2026-12-05T00:45:00Z",
-      "processed_at": "2026-12-06T18:39:32.313067+00:00"
+      "description": "Did you realise?...",
+      "url": "https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game",
+      "publishedAt": "2026-12-05T16:00:00Z",
+      "processed_at": "2026-12-07T01:00:55.303949+00:00"
     },
     {
-      "title": "Jak & Daxter's 25th Anniversary Celebrated with PS5 Theme, Free Avatars, More - Push Square",
+      "title": "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way - Polygon.com",
       "source": {
-        "name": "Push Square"
+        "name": "Polygon"
       },
-      "description": "Jak for good?...",
-      "url": "https://www.pushsquare.com/news/2026/12/jak-and-daxters-25th-anniversary-celebrated-with-ps5-theme-free-avatars-more",
-      "publishedAt": "2026-12-05T00:30:00Z",
-      "processed_at": "2026-12-06T18:39:32.313067+00:00"
+      "description": "The entrusted Bibliothèque nationale de France with never-before-seen materials from GTA 6's develop...",
+      "url": "https://www.polygon.com/gta-6-national-library-of-france-archive/",
+      "publishedAt": "2026-12-05T15:53:48Z",
+      "processed_at": "2026-12-07T01:00:55.303949+00:00"
     }
   ],
-  "lastUpdated": "2026-12-06T18:39:32.313118+00:00",
+  "lastUpdated": "2026-12-07T01:00:55.304022+00:00",
   "source": "NewsAPI",
   "metadata": {
     "processed_by": "GitHub Actions",
