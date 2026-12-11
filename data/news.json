@@ -1,109 +1,99 @@
 {
   "status": "success",
-  "totalResults": 10,
+  "totalResults": 9,
   "articles": [
     {
-      "title": "I Went To A 'Parents Should Know Before You Buy GTA 6' Talk This Weekend - Kotaku",
+      "title": "Star Wars: Knights of the Old Republic Remake Microsoft Store page appears with trailer, screenshots - Gematsu",
+      "source": {
+        "name": "Gematsu"
+      },
+      "description": "A Microsoft Store page for the long-dormant Star Wars: Knights of the Old Republic Remake has appear...",
+      "url": "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-microsoft-store-page-appears-with-trailer-screenshots",
+      "publishedAt": "2026-12-10T06:08:16Z",
+      "processed_at": "2026-12-11T08:21:05.004509+00:00"
+    },
+    {
+      "title": "VLSI 2026 Roundup: TSMC A16 vs. Intel 18A-P and Samsung SF2P - SemiAnalysis",
+      "source": {
+        "name": "Google News"
+      },
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjcjNHSnVleHdlOVdRSXpFaERCbHJXT1R1dmNoSS1Pek9xZnJfdnA5OEdRazZUemxlRjVfN0Vfd0Q1Y2pfcHBNNHo3S0ZOaVhwaFFjeWwyUmwzQQ?oc=5",
+      "publishedAt": "2026-12-10T02:40:53Z",
+      "processed_at": "2026-12-11T08:21:05.004509+00:00"
+    },
+    {
+      "title": "Nintendo Switch 2 System Update 23.6.0 Is Now Live, Here Are The Full Patch Notes - Nintendo Life",
+      "source": {
+        "name": "Nintendo Life"
+      },
+      "description": "Improves the \"user experience\"...",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-2-system-update-23-6-0-is-now-live-here-are-the-full-patch-notes",
+      "publishedAt": "2026-12-10T02:05:00Z",
+      "processed_at": "2026-12-11T08:21:05.004509+00:00"
+    },
+    {
+      "title": "Rockstar Updates Suggest GTA 6 Steam Launch Could Be Sooner Than Anticipated - TechPowerUp",
+      "source": {
+        "name": "Techpowerup.com"
+      },
+      "description": "Rockstar hasn't provided any concrete launch date for the arrival of Grand Theft Auto VI on PC, but ...",
+      "url": "https://www.techpowerup.com/355650/rockstar-updates-suggest-gta-6-steam-launch-could-be-sooner-than-anticipated",
+      "publishedAt": "2026-12-10T00:49:12Z",
+      "processed_at": "2026-12-11T08:21:05.004509+00:00"
+    },
+    {
+      "title": "iOS 27.3 Launches Next Week: Here's What's New - MacRumors",
+      "source": {
+        "name": "MacRumors"
+      },
+      "description": "Your iPhone is about to get better in several ways, with Apple set to release iOS 27.3 in just about...",
+      "url": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/",
+      "publishedAt": "2026-12-10T00:21:00Z",
+      "processed_at": "2026-12-11T08:21:05.004509+00:00"
+    },
+    {
+      "title": "GTA 6 PS5 Patch 1.003.001 Out Now, Get All the Details Here - Push Square",
+      "source": {
+        "name": "Push Square"
+      },
+      "description": "Here's what GTA 6 patch 1.003.001 does...",
+      "url": "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here",
+      "publishedAt": "2026-12-09T23:28:17Z",
+      "processed_at": "2026-12-11T08:21:05.004509+00:00"
+    },
+    {
+      "title": "Epic Games is going all in on AI, whether ‘Fortnite’ players like it or not - NBC News",
+      "source": {
+        "name": "NBC News"
+      },
+      "description": "“Fortnite” has become the latest flashpoint in gamers’ fight over generative AI, with Epic Games exe...",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/fortnite-epic-games-ai-backlash-ceo-tim-sweeney-rcna611377",
+      "publishedAt": "2026-12-09T22:38:39Z",
+      "processed_at": "2026-12-11T08:21:05.004509+00:00"
+    },
+    {
+      "title": "GTA 6 Has Taken Over This Retirement Home - Kotaku",
       "source": {
         "name": "Kotaku"
       },
-      "description": "Everything old is new again...",
-      "url": "https://kotaku.com/i-went-to-a-parents-should-know-before-you-buy-gta-6-talk-2001006171",
-      "publishedAt": "2026-12-09T13:00:22Z",
-      "processed_at": "2026-12-10T16:29:04.360062+00:00"
+      "description": "The 'G' stands for 'grandma'...",
+      "url": "https://kotaku.com/gta-6-has-taken-over-this-french-retirement-home-2001006754",
+      "publishedAt": "2026-12-09T22:30:45Z",
+      "processed_at": "2026-12-11T08:21:05.004509+00:00"
     },
     {
-      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure - The Hacker News",
+      "title": "I'm a nanny to ultra-rich families. Perks like designer jewelry and luxury bags are great, but there are trade-offs. - Business Insider",
       "source": {
-        "name": "Internet"
+        "name": "Business Insider"
       },
-      "description": "Critical ASP.NET flaw CVE-2026-142748 draws 126 exploitation attempts within 24 hours of disclosure,...",
-      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-      "publishedAt": "2026-12-09T11:26:00Z",
-      "processed_at": "2026-12-10T16:29:04.360062+00:00"
-    },
-    {
-      "title": "EXCLUSIVE: Injustice 3 Story Synopsis Reveals First Game Details - Insider Gaming",
-      "source": {
-        "name": "Insider-gaming.com"
-      },
-      "description": "Alongside the first Injustice 3 screenshots, we have the first details on the game's story and the d...",
-      "url": "https://insider-gaming.com/exclusive-injustice-3-story-synopsis-reveals-first-game-details/",
-      "publishedAt": "2026-12-09T10:42:05Z",
-      "processed_at": "2026-12-10T16:29:04.360062+00:00"
-    },
-    {
-      "title": "Update to the Warhammer 40,000 rules site - Warhammer Community",
-      "source": {
-        "name": "Warhammer-community.com"
-      },
-      "description": "The Munitorum Field Manual is changing...",
-      "url": "https://www.warhammer-community.com/articles/hinyh1uu/update-to-the-warhammer-40000-rules-site",
-      "publishedAt": "2026-12-09T10:32:16Z",
-      "processed_at": "2026-12-10T16:29:04.360062+00:00"
-    },
-    {
-      "title": "The best games of 2026, picked by NPR's staff - NPR",
-      "source": {
-        "name": "NPR"
-      },
-      "description": "NPR staff round up their favorite games from a year defined by Grand Theft Auto 6's titanic release....",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
-      "publishedAt": "2026-12-09T10:00:00Z",
-      "processed_at": "2026-12-10T16:29:04.360062+00:00"
-    },
-    {
-      "title": "Samsung is getting into the holiday spirit... by savagely mocking the iPhone Duo yet again - PhoneArena",
-      "source": {
-        "name": "PhoneArena"
-      },
-      "description": "",
-      "url": "https://www.phonearena.com/news/samsung-new-galaxy-z-fold-8-ads-savagely-mocking-iphone-duo-yet-again_id185443",
-      "publishedAt": "2026-12-09T08:06:09Z",
-      "processed_at": "2026-12-10T16:29:04.360062+00:00"
-    },
-    {
-      "title": "Minecraft's 'Deep Freeze' Content Drop Adds Two Welcome Updates On Switch 2 - Nintendo Life",
-      "source": {
-        "name": "Nintendo Life"
-      },
-      "description": "Mouse Mode and increased storage for world data...",
-      "url": "https://www.nintendolife.com/news/2026/12/minecrafts-deep-freeze-content-drop-adds-two-welcome-updates-on-switch-2",
-      "publishedAt": "2026-12-09T06:55:00Z",
-      "processed_at": "2026-12-10T16:29:04.360062+00:00"
-    },
-    {
-      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them - The Hacker News",
-      "source": {
-        "name": "Internet"
-      },
-      "description": "Microsoft patches a record 1,329 security flaws, including two actively exploited vulnerabilities in...",
-      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-      "publishedAt": "2026-12-09T06:22:00Z",
-      "processed_at": "2026-12-10T16:29:04.360062+00:00"
-    },
-    {
-      "title": "Wordle today: The answer and hints for December 9, 2026 - Mashable",
-      "source": {
-        "name": "Mashable"
-      },
-      "description": "Here are some tips and tricks to help you find the answer to \"Wordle\" #1999....",
-      "url": "https://mashable.com/entertainment/wordle-today-answer-december-9-2026",
-      "publishedAt": "2026-12-09T06:00:00Z",
-      "processed_at": "2026-12-10T16:29:04.360062+00:00"
-    },
-    {
-      "title": "Pokémon Pokopia Updated To Version 3.0.0, Here Are The Full Patch Notes - Nintendo Life",
-      "source": {
-        "name": "Nintendo Life"
-      },
-      "description": "Free update, graphics quality options, DLC and much more...",
-      "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-0-here-are-the-full-patch-notes",
-      "publishedAt": "2026-12-09T02:14:35Z",
-      "processed_at": "2026-12-10T16:29:04.360062+00:00"
+      "description": "Samantha Jordan has received healthcare benefits, retirement contributions, and luxury gifts while n...",
+      "url": "https://www.businessinsider.com/ultra-rich-nanny-job-benefits-healthcare-retirement-perks-2026-12#article",
+      "publishedAt": "2026-12-09T22:30:00Z",
+      "processed_at": "2026-12-11T08:21:05.004509+00:00"
     }
   ],
-  "lastUpdated": "2026-12-10T16:29:04.360135+00:00",
+  "lastUpdated": "2026-12-11T08:21:05.004595+00:00",
   "source": "NewsAPI",
   "metadata": {
     "processed_by": "GitHub Actions",
