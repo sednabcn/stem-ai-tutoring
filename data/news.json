@@ -1,99 +1,109 @@
 {
   "status": "success",
-  "totalResults": 9,
+  "totalResults": 10,
   "articles": [
     {
-      "title": "ESO Director's 2026 End-of-Year Letter - elderscrollsonline.com",
-      "source": {
-        "name": "Elderscrollsonline.com"
-      },
-      "description": "",
-      "url": "https://www.elderscrollsonline.com/en-us/agegate",
-      "publishedAt": "2026-12-15T15:09:36Z",
-      "processed_at": "2026-12-16T15:53:12.828783+00:00"
-    },
-    {
-      "title": "Astartes II ready to make its debut on Warhammer TV - Warhammer Community",
-      "source": {
-        "name": "Warhammer-community.com"
-      },
-      "description": "The action-packed Warhammer 40,000 animation Astartes II is released this week!...",
-      "url": "https://www.warhammer-community.com/articles/jlqnjkyy/astartes-ii-ready-to-make-its-debut-on-warhammer-tv",
-      "publishedAt": "2026-12-15T14:35:09Z",
-      "processed_at": "2026-12-16T15:53:12.828783+00:00"
-    },
-    {
-      "title": "Nintendo Today! App Is Getting A Huge Refresh Later This Week - Nintendo Life",
-      "source": {
-        "name": "Nintendo Life"
-      },
-      "description": "",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-today-app-is-getting-a-huge-refresh-later-this-week",
-      "publishedAt": "2026-12-15T14:30:00Z",
-      "processed_at": "2026-12-16T15:53:12.828783+00:00"
-    },
-    {
-      "title": "Here’s what it looks like to take the ‘brutally honest’ health age test in iOS 27.3 - 9to5Mac",
+      "title": "Apple releases iOS 27.4 beta 1 for iPhone developers - 9to5Mac",
       "source": {
         "name": "9to5Mac"
       },
-      "description": "The redesigned Health app is one of the most significant changes in iOS 27.3, and it includes a long...",
-      "url": "https://9to5mac.com/2026/12/15/heres-what-it-looks-like-to-take-the-brutally-honest-health-age-test-in-ios-27-3/",
-      "publishedAt": "2026-12-15T13:30:00Z",
-      "processed_at": "2026-12-16T15:53:12.828783+00:00"
+      "description": "Apple has released iOS 27.4 beta 1 for iPhone. If last year is any indication, developers could be w...",
+      "url": "https://9to5mac.com/2026/12/15/apple-releases-ios-27-4-beta-1-for-iphone/",
+      "publishedAt": "2026-12-15T18:06:00Z",
+      "processed_at": "2026-12-16T22:55:37.920147+00:00"
     },
     {
-      "title": "Epic Exec Says No ‘GTA 6’ Features Are ‘Out Of Reach Of AI’ - Forbes",
+      "title": "Google announces Lyria 4 music AI with more \"creative control\" - Ars Technica",
       "source": {
-        "name": "Forbes"
+        "name": "Ars Technica"
       },
-      "description": "",
-      "url": "https://www.forbes.com/sites/paultassi/2026/12/15/epic-exec-says-no-gta-6-features-are-out-of-reach-of-ai/",
-      "publishedAt": "2026-12-15T12:55:22Z",
-      "processed_at": "2026-12-16T15:53:12.828783+00:00"
+      "description": "The DeepMind team believes Lyria 4 can be an element of your creative expression....",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "publishedAt": "2026-12-15T18:00:31Z",
+      "processed_at": "2026-12-16T22:55:37.920147+00:00"
     },
     {
-      "title": "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence - Eurogamer.net",
+      "title": "How TV Manufacturers Are Detecting TV Reviewers - Hackaday",
       "source": {
-        "name": "Eurogamer.net"
+        "name": "Hackaday"
       },
-      "description": "Fresh executive producer Ion Hazzikostas has pointed to a desire to prioritise quality over quantity...",
-      "url": "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence",
-      "publishedAt": "2026-12-15T12:51:30Z",
-      "processed_at": "2026-12-16T15:53:12.828783+00:00"
+      "description": "It’s no surprise that manufacturers love to have their product shine in a review, but to go a step b...",
+      "url": "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/",
+      "publishedAt": "2026-12-15T18:00:00Z",
+      "processed_at": "2026-12-16T22:55:37.920147+00:00"
     },
     {
-      "title": "Until Dawn 2 Is a 30fps-Only Game on Base PS5 and PS5 Pro - Push Square",
+      "title": "Apple Home gets upgraded in two ways with iOS 27.3 - 9to5Mac",
       "source": {
-        "name": "Push Square"
+        "name": "9to5Mac"
       },
-      "description": "No graphics options available...",
-      "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-is-a-30fps-only-game-on-base-ps5-and-ps5-pro",
-      "publishedAt": "2026-12-15T12:30:00Z",
-      "processed_at": "2026-12-16T15:53:12.828783+00:00"
+      "description": "iOS 27.3 launched this week with many new features, including two changes that make Apple Home even ...",
+      "url": "https://9to5mac.com/2026/12/15/apple-home-gets-upgraded-in-two-ways-with-ios-27-3/",
+      "publishedAt": "2026-12-15T17:59:00Z",
+      "processed_at": "2026-12-16T22:55:37.920147+00:00"
     },
     {
-      "title": "Claude now lets you create widgets on iOS and Android - TechCrunch",
+      "title": "The No. 1 Best Fruits to Help Lower Your Risk of Heart Disease, Dementia and Cancer - TODAY.com",
       "source": {
-        "name": "TechCrunch"
+        "name": "TODAY"
       },
-      "description": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps t...",
-      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "publishedAt": "2026-12-15T12:24:20Z",
-      "processed_at": "2026-12-16T15:53:12.828783+00:00"
+      "description": "Fruit has health benefits due to fiber, prebiotics, flavonoids and omega-3 fatty acids. These fruits...",
+      "url": "https://www.today.com/health/diet-fitness/best-fruits-reduce-heart-disease-risk-cancer-dementia-high-cholesterol-rcna614575",
+      "publishedAt": "2026-12-15T17:39:36Z",
+      "processed_at": "2026-12-16T22:55:37.920147+00:00"
     },
     {
-      "title": "You Can Play FromSoftware's The Duskbloods' Network Test on PC at 4K/60 FPS with NVIDIA DLSS - DSOGaming",
+      "title": "Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now - The Verge",
       "source": {
-        "name": "Google News"
+        "name": "The Verge"
       },
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV1MzWm53QjR5M0FBSllYTk1FYkNkMGoxeHQzbUlUZ05PUVpGZHZCeVpDSHFpN25rRnhBSG81bmtNdzhoSV9FbVpKMTcyWmNaTzRnM1NWN2xTeVFCUElramRZek53SjVlZVhmT3hwY0tPaGhJZUYxdm9Zd3dYb2Q2MlFBU1dyRTg1ME13QU5sR2VPMldBOElfZVUxY3NvWE9ac2Fob3VEMnNtV0hDLXZRcVlnMThScHQxWTAwN3drQQ?oc=5",
-      "publishedAt": "2026-12-15T12:19:54Z",
-      "processed_at": "2026-12-16T15:53:12.828783+00:00"
+      "description": "While it resembles the original Switch Pro Controller, the updated model features extra buttons and ...",
+      "url": "https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026",
+      "publishedAt": "2026-12-15T17:36:09Z",
+      "processed_at": "2026-12-16T22:55:37.920147+00:00"
+    },
+    {
+      "title": "Gemini for Mac gets Messages, Mail, & other Apple integrations as computer use goes free - 9to5Google",
+      "source": {
+        "name": "9to5google.com"
+      },
+      "description": "Following yesterday’s Gemini agent announcement, Google is rolling out big updates for the Gemini ap...",
+      "url": "http://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
+      "publishedAt": "2026-12-15T17:36:00Z",
+      "processed_at": "2026-12-16T22:55:37.920147+00:00"
+    },
+    {
+      "title": "GTA VI now has a working PlayStation 2 emulator on PS5 - VideoCardz.com",
+      "source": {
+        "name": "Videocardz.com"
+      },
+      "description": "Modder Sword demonstrates GTA: Vice City Stories running inside GTA VI using a PS2 emulator, complet...",
+      "url": "https://videocardz.com/newz/gta-vi-now-has-a-working-playstation-2-emulator-on-ps5",
+      "publishedAt": "2026-12-15T17:31:07Z",
+      "processed_at": "2026-12-16T22:55:37.920147+00:00"
+    },
+    {
+      "title": "GTA 6's Vignette Explained: What Is It And Can You Turn It Off - Kotaku",
+      "source": {
+        "name": "Kotaku"
+      },
+      "description": "That dark vignette at the top of the screen in GTA 6 isn't there because Jason and Lucia need to sle...",
+      "url": "https://kotaku.com/trying-to-get-to-the-bottom-of-one-of-gta-6s-most-debated-features-2001009336",
+      "publishedAt": "2026-12-15T17:30:28Z",
+      "processed_at": "2026-12-16T22:55:37.920147+00:00"
+    },
+    {
+      "title": "GTA 6's Out of Control Mods Have Pirates Feeling Smug - Polygon.com",
+      "source": {
+        "name": "Polygon"
+      },
+      "description": "GTA 6 mods on PC and PS5 have some fans gloating about port naysayers, or to Rockstar parent company...",
+      "url": "https://www.polygon.com/gta-6-pc-ps5-mod-menu-leonida-fitgirlrepack-reddit-mildfrumple/",
+      "publishedAt": "2026-12-15T17:21:12Z",
+      "processed_at": "2026-12-16T22:55:37.920147+00:00"
     }
   ],
-  "lastUpdated": "2026-12-16T15:53:12.828855+00:00",
+  "lastUpdated": "2026-12-16T22:55:37.920216+00:00",
   "source": "NewsAPI",
   "metadata": {
     "processed_by": "GitHub Actions",
