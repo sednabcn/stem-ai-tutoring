@@ -1,16 +1,36 @@
 {
   "status": "success",
-  "totalResults": 9,
+  "totalResults": 10,
   "articles": [
     {
-      "title": "Wordle today: The answer and hints for December 18, 2026 - Mashable",
+      "title": "Star Wars-inspired 'LUKE Arm' with nerve interface lets amputee feel his wife's hand - Fox News",
       "source": {
-        "name": "Mashable"
+        "name": "Fox News"
       },
-      "description": "Here are some tips and tricks to help you find the answer to \"Wordle\" #2008....",
-      "url": "https://mashable.com/entertainment/wordle-today-answer-december-18-2026",
-      "publishedAt": "2026-12-19T03:03:59Z",
-      "processed_at": "2026-12-20T07:42:07.340019+00:00"
+      "description": "Avi Davidson can feel his wife's hand through a Star Wars-inspired bionic arm in a University of Uta...",
+      "url": "https://www.foxnews.com/tech/star-wars-inspired-luke-arm-nerve-interface-lets-amputee-feel-wifes-hand",
+      "publishedAt": "2026-12-19T12:05:24Z",
+      "processed_at": "2026-12-20T14:08:24.607711+00:00"
+    },
+    {
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI - CNBC",
+      "source": {
+        "name": "CNBC"
+      },
+      "description": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts e...",
+      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "publishedAt": "2026-12-19T09:46:52Z",
+      "processed_at": "2026-12-20T14:08:24.607711+00:00"
+    },
+    {
+      "title": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2 - Nintendo Life",
+      "source": {
+        "name": "Nintendo Life"
+      },
+      "description": "Try campaign, multiplayer and DMZ...",
+      "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
+      "publishedAt": "2026-12-19T02:55:00Z",
+      "processed_at": "2026-12-20T14:08:24.607711+00:00"
     },
     {
       "title": "Type: Null and Silvally arrive in Pokémon GO during Pokémon GO Tour: Alola! - Pokémon GO",
@@ -20,7 +40,7 @@
       "description": "",
       "url": "https://pokemongo.com/news/type-null-and-silvally",
       "publishedAt": "2026-12-19T00:29:01Z",
-      "processed_at": "2026-12-20T07:42:07.340019+00:00"
+      "processed_at": "2026-12-20T14:08:24.607711+00:00"
     },
     {
       "title": "Linux app support fixes one of the Googlebooks’ biggest problems - The Verge",
@@ -30,7 +50,27 @@
       "description": "Apps Lab fixes a couple of the biggest issues with the Googlebooks, including allowing you to run th...",
       "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
       "publishedAt": "2026-12-18T23:47:42Z",
-      "processed_at": "2026-12-20T07:42:07.340019+00:00"
+      "processed_at": "2026-12-20T14:08:24.607711+00:00"
+    },
+    {
+      "title": "10 tech gifts for people who already have everything - NJ.com",
+      "source": {
+        "name": "nj.com"
+      },
+      "description": "",
+      "url": "https://www.nj.com/shopping-deals/2026/12/10-tech-gifts-that-will-keep-you-entertained-for-hours.html",
+      "publishedAt": "2026-12-18T23:30:00Z",
+      "processed_at": "2026-12-20T14:08:24.607711+00:00"
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows - The Verge",
+      "source": {
+        "name": "The Verge"
+      },
+      "description": "OpenAI’s Skydive voice control mode for computers is out on Windows after initially launching on mac...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "publishedAt": "2026-12-18T23:04:08Z",
+      "processed_at": "2026-12-20T14:08:24.607711+00:00"
     },
     {
       "title": "GTA 6′ s Rubber-Banding Problem Has Ruined Racing For Me - Kotaku",
@@ -40,17 +80,17 @@
       "description": "Rockstar auto-know better, but GTA 6’s races suck...",
       "url": "https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852",
       "publishedAt": "2026-12-18T23:00:46Z",
-      "processed_at": "2026-12-20T07:42:07.340019+00:00"
+      "processed_at": "2026-12-20T14:08:24.607711+00:00"
     },
     {
-      "title": "iPhone Air 2, 18 and 18e dummy units detail their design changes - GSMArena.com news - GSMArena.com",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data - Ars Technica",
       "source": {
-        "name": "GSMArena.com"
+        "name": "Ars Technica"
       },
-      "description": "This is what the next crop of iPhone will look like. Apple is expected to kick off 2027 with three n...",
-      "url": "https://www.gsmarena.com/iphone_air_2_18_and_18e_dummy_units_detail_their_design_changes-news-75984.php",
-      "publishedAt": "2026-12-18T22:51:02Z",
-      "processed_at": "2026-12-20T07:42:07.340019+00:00"
+      "description": "Nine PBS couldn't access the data after its cloud service provider ghosted it....",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "publishedAt": "2026-12-18T22:55:08Z",
+      "processed_at": "2026-12-20T14:08:24.607711+00:00"
     },
     {
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension - TechCrunch",
@@ -60,40 +100,10 @@
       "description": "The digital rights group also introduced a free browser extension that removes AI-generated summarie...",
       "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "publishedAt": "2026-12-18T22:19:44Z",
-      "processed_at": "2026-12-20T07:42:07.340019+00:00"
-    },
-    {
-      "title": "BMW drops another gas car as its Neue Klasse EVs roll out - Electrek",
-      "source": {
-        "name": "Electrek"
-      },
-      "description": "BMW is making more changes to its lineup as it prepares for a new generation of vehicles, with anoth...",
-      "url": "http://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/",
-      "publishedAt": "2026-12-18T21:41:00Z",
-      "processed_at": "2026-12-20T07:42:07.340019+00:00"
-    },
-    {
-      "title": "Gather your crew for Wishiwashi’s debut during the Gone Fishing event! - Pokémon GO",
-      "source": {
-        "name": "Pokemongo.com"
-      },
-      "description": "",
-      "url": "https://pokemongo.com/news/gone-fishing-2027",
-      "publishedAt": "2026-12-18T21:13:48Z",
-      "processed_at": "2026-12-20T07:42:07.340019+00:00"
-    },
-    {
-      "title": "Alphabet Stock: Google’s Powerful New Gemini AI Agent Could Unlock Billions in Revenue - Barchart.com",
-      "source": {
-        "name": "Barchart.com"
-      },
-      "description": "Google is turning Gemini into an AI agent that can manage everyday tasks, potentially giving Alphabe...",
-      "url": "https://www.barchart.com/story/news/9355690/alphabet-stock-googles-powerful-new-gemini-ai-agent-could-unlock-billions-in-revenue",
-      "publishedAt": "2026-12-18T20:42:32Z",
-      "processed_at": "2026-12-20T07:42:07.340019+00:00"
+      "processed_at": "2026-12-20T14:08:24.607711+00:00"
     }
   ],
-  "lastUpdated": "2026-12-20T07:42:07.340099+00:00",
+  "lastUpdated": "2026-12-20T14:08:24.607771+00:00",
   "source": "NewsAPI",
   "metadata": {
     "processed_by": "GitHub Actions",
