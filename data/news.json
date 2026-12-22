@@ -1,26 +1,46 @@
 {
   "status": "success",
-  "totalResults": 9,
+  "totalResults": 8,
   "articles": [
     {
-      "title": "Caught Puji Bowled Ash - R Ashwin - For over six months, I used to sit in dark rooms and not watch cricket - Cricinfo",
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts - BleepingComputer",
       "source": {
-        "name": "Cricinfo.com"
+        "name": "BleepingComputer"
       },
-      "description": "The former India spinner and his team-mate Cheteshwar Pujara talk about the regrets they had after r...",
-      "url": "https://www.cricinfo.com/story/r-ashwin-for-over-six-months-i-used-to-sit-in-dark-rooms-and-not-watch-cricket-1567392",
-      "publishedAt": "2026-12-21T02:33:00Z",
-      "processed_at": "2026-12-22T03:03:57.883191+00:00"
+      "description": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, al...",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "publishedAt": "2026-12-21T03:53:54Z",
+      "processed_at": "2026-12-22T11:04:21.347046+00:00"
     },
     {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI - TechCrunch",
+      "title": "GPT-6.3 Astra Reportedly Unlocks BitLocker-Locked Windows PC Without Recovery Key - CyberSecurityNews",
       "source": {
-        "name": "TechCrunch"
+        "name": "Cybersecuritynews.com"
       },
-      "description": "Astrology app downloads in India grew more than 100% year over year between January and November, wh...",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "publishedAt": "2026-12-21T01:00:00Z",
-      "processed_at": "2026-12-22T03:03:57.883191+00:00"
+      "description": "A claim that GPT-6.3 Astra helped unlock an ASUS laptop secured with BitLocker has drawn attention, ...",
+      "url": "https://cybersecuritynews.com/gpt-6-3-astra-bitlocker-recovery/",
+      "publishedAt": "2026-12-21T03:53:50Z",
+      "processed_at": "2026-12-22T11:04:21.347046+00:00"
+    },
+    {
+      "title": "15 scientists and experts who left US to pursue careers in China in 2026 - South China Morning Post",
+      "source": {
+        "name": "Post Magazine"
+      },
+      "description": "From a top diabetes doctor to a ‘rising star’ in chemical engineering, here are some experts who mad...",
+      "url": "https://www.scmp.com/news/china/science/article/3377402/15-scientists-and-experts-who-left-united-states-pursue-careers-china-2026",
+      "publishedAt": "2026-12-21T03:20:08Z",
+      "processed_at": "2026-12-22T11:04:21.347046+00:00"
+    },
+    {
+      "title": "The one-day Galaxy S27 128GB storage scare is over and many of you called it - PhoneArena",
+      "source": {
+        "name": "PhoneArena"
+      },
+      "description": "The base Galaxy S27 keeps the 256 GB floor the Galaxy S26 set, but it starts at post-hike money....",
+      "url": "https://www.phonearena.com/news/the-one-day-galaxy-s27-128gb-storage-scare-is-over-and-many-of-you-called-it_id185688",
+      "publishedAt": "2026-12-21T01:50:06Z",
+      "processed_at": "2026-12-22T11:04:21.347046+00:00"
     },
     {
       "title": "Soulcalibur's 30th Anniversary Begins With Official Logo Reveal - Nintendo Life",
@@ -30,17 +50,27 @@
       "description": "\"The Legend Will Never Die\"...",
       "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal",
       "publishedAt": "2026-12-21T00:30:00Z",
-      "processed_at": "2026-12-22T03:03:57.883191+00:00"
+      "processed_at": "2026-12-22T11:04:21.347046+00:00"
+    },
+    {
+      "title": "PlayStation In No Rush To Launch The PS6 - Dark Horizons",
+      "source": {
+        "name": "Dark Horizons"
+      },
+      "description": "Sony president and CEO Hiroki Totoki has indicated that his company is in not in a major rush to mov...",
+      "url": "https://www.darkhorizons.com/playstation-in-no-rush-to-launch-the-ps6/",
+      "publishedAt": "2026-12-21T00:24:26Z",
+      "processed_at": "2026-12-22T11:04:21.347046+00:00"
     },
     {
       "title": "I stopped treating Gemini like ChatGPT; it became infinitely more useful - Android Police",
       "source": {
-        "name": "Google News"
+        "name": "Android Police"
       },
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUDhicjB2b2g3TlJOODJqUWxkVkxsTVZ5ZFUtU3EzTFl4eVdWUWJoMFRCa3Myb0U3QVlBeFB1UFZwekM4NXp4cXdxMG5pbGxOVDQta3k3cC0tR3JaekZEcVltTmlXcmtsUDhuUVhESWpZam4ydUFXMU5WZm1Tel9NQXZjZ2UwQjhvRkJ2RlFRT2ozVTRqN0thUkJMRVFiTnY0MWc?oc=5",
+      "description": "Playing to Gemini's unique strengths...",
+      "url": "https://www.androidpolice.com/stopped-treating-gemini-like-chatgpt-it-became-infinitely-more-useful/",
       "publishedAt": "2026-12-21T00:00:00Z",
-      "processed_at": "2026-12-22T03:03:57.883191+00:00"
+      "processed_at": "2026-12-22T11:04:21.347046+00:00"
     },
     {
       "title": "Wild New Theory Suggests The Universe Once Created Its Own Time Machines - ScienceAlert",
@@ -50,50 +80,10 @@
       "description": "The notion that we could step outside the ambient flow of time has appeared in fiction repeatedly, f...",
       "url": "https://www.sciencealert.com/ancient-time-machines-may-once-have-littered-the-universe-physicist-proposes",
       "publishedAt": "2026-12-20T22:00:14Z",
-      "processed_at": "2026-12-22T03:03:57.883191+00:00"
-    },
-    {
-      "title": "Physical Disc Sales Are Surging All Over… Except For Gaming - Kotaku",
-      "source": {
-        "name": "Kotaku"
-      },
-      "description": "Vinyl is selling like it’s the ‘80s again and Best Buy is retreating to DVDs, but when players get b...",
-      "url": "https://kotaku.com/physical-disc-sales-are-surging-all-over-except-for-gaming-2001011422",
-      "publishedAt": "2026-12-20T21:39:33Z",
-      "processed_at": "2026-12-22T03:03:57.883191+00:00"
-    },
-    {
-      "title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist - Polygon.com",
-      "source": {
-        "name": "Polygon"
-      },
-      "description": "Epic Games has adopted an AI-focused model but doesn't want its products to be used to help train th...",
-      "url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
-      "publishedAt": "2026-12-20T21:03:51Z",
-      "processed_at": "2026-12-22T03:03:57.883191+00:00"
-    },
-    {
-      "title": "An enthusiast compared the graphics in the PengVIn version of Grand Theft Auto VI on PC with the Xbox Series X in 4K. - GameGPU",
-      "source": {
-        "name": "Gamegpu.com"
-      },
-      "description": "An enthusiast compared the Xbox Series X and PC versions of PengVIn in 4K with the PS5 Pro preset, a...",
-      "url": "https://en.gamegpu.com/news/igry/entuziast-sravnil-grafiku-v-grand-theft-auto-vi-versii-pengvin-na-pk-s-xbox-series-x-v-4k",
-      "publishedAt": "2026-12-20T20:56:24Z",
-      "processed_at": "2026-12-22T03:03:57.883191+00:00"
-    },
-    {
-      "title": "Doctors warn popular sleep supplement is ‘overhyped’ — for some, it’s ‘completely useless’ - New York Post",
-      "source": {
-        "name": "New York Post"
-      },
-      "description": "The sleep supplement market shows no signs of slowing down, but some health professionals say one ch...",
-      "url": "https://nypost.com/2026/12/20/health/doctors-warn-popular-sleep-supplement-is-overhyped/",
-      "publishedAt": "2026-12-20T20:14:00Z",
-      "processed_at": "2026-12-22T03:03:57.883191+00:00"
+      "processed_at": "2026-12-22T11:04:21.347046+00:00"
     }
   ],
-  "lastUpdated": "2026-12-22T03:03:57.883265+00:00",
+  "lastUpdated": "2026-12-22T11:04:21.347093+00:00",
   "source": "NewsAPI",
   "metadata": {
     "processed_by": "GitHub Actions",
