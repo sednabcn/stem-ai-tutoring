@@ -1,7 +1,47 @@
 {
   "status": "success",
-  "totalResults": 10,
+  "totalResults": 9,
   "articles": [
+    {
+      "title": "Dirty Wrap is the latest in a string of Linux kernel vulnerabilities - Ars Technica",
+      "source": {
+        "name": "Ars Technica"
+      },
+      "description": "The privilege escalation flaw dates back to December 2018....",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "publishedAt": "2026-12-22T20:30:45Z",
+      "processed_at": "2026-12-23T23:59:08.957200+00:00"
+    },
+    {
+      "title": "Saber’s CEO talks unfiltered about Star Wars: Knights of the Old Republic remakes, their mysterious Jurassic Park game and more - Game File | Stephen Totilo",
+      "source": {
+        "name": "Gamefile.news"
+      },
+      "description": "We even briefly discussed the future of SnowRunner....",
+      "url": "https://www.gamefile.news/p/sabers-ceo-on-kotor-remake-jurassic-park-survival-turok",
+      "publishedAt": "2026-12-22T19:48:46Z",
+      "processed_at": "2026-12-23T23:59:08.957200+00:00"
+    },
+    {
+      "title": "60+ Of The Best Switch 1 & 2 Games Discounted In Nintendo's 'Play The Hits' Sale (North America) - Nintendo Life",
+      "source": {
+        "name": "Nintendo Life"
+      },
+      "description": "Every game we scored 9/10 or higher...",
+      "url": "https://www.nintendolife.com/guides/60plus-of-the-best-switch-1-and-2-games-discounted-in-nintendos-play-the-hits-sale-north-america",
+      "publishedAt": "2026-12-22T19:41:17Z",
+      "processed_at": "2026-12-23T23:59:08.957200+00:00"
+    },
+    {
+      "title": "Microsoft Resolves Xbox Outage, Citing Server Issue - WSJ",
+      "source": {
+        "name": "The Wall Street Journal"
+      },
+      "description": "",
+      "url": "https://www.wsj.com/tech/microsoft-says-xbox-outage-taking-longer-than-expected-to-resolve-a1a201e8",
+      "publishedAt": "2026-12-22T19:22:00Z",
+      "processed_at": "2026-12-23T23:59:08.957200+00:00"
+    },
     {
       "title": "21 New Mountain Bikes and eMTBs That May Tempt You in 2027 - Pinkbike",
       "source": {
@@ -10,7 +50,7 @@
       "description": "Not too many tea leaves were harmed in the making of this article....",
       "url": "https://www.pinkbike.com/news/22-new-bikes-and-ebikes-that-may-tempt-you-in-2027.html",
       "publishedAt": "2026-12-22T19:08:19Z",
-      "processed_at": "2026-12-23T19:47:56.371339+00:00"
+      "processed_at": "2026-12-23T23:59:08.957200+00:00"
     },
     {
       "title": "Adam Cole's Top 10 Games of 2026 - Giant Bomb",
@@ -20,17 +60,27 @@
       "description": "Adam Cole's Top 10 Games of 2026 - A guest list for GiantBomb.com's 2026 Game of the Year extravagan...",
       "url": "https://giantbomb.com/articles/adam-coles-top-10-games-of-2026",
       "publishedAt": "2026-12-22T19:00:00Z",
-      "processed_at": "2026-12-23T19:47:56.371339+00:00"
+      "processed_at": "2026-12-23T23:59:08.957200+00:00"
     },
     {
-      "title": "GTA VI’s Best Ending Is Better Than Its Worst Chapter - Aftermath",
+      "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more - 9to5Mac",
       "source": {
-        "name": "Aftermath.site"
+        "name": "9to5Mac"
       },
-      "description": "GTA VI isn't without its faults...",
-      "url": "https://aftermath.site/gta-6-grand-theft-auto-vi-ending/",
-      "publishedAt": "2026-12-22T17:57:19Z",
-      "processed_at": "2026-12-23T19:47:56.371339+00:00"
+      "description": "Apple has just released a revision to iOS 27.4 beta 1 and a variety of related updates. Here's what ...",
+      "url": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/",
+      "publishedAt": "2026-12-22T18:44:00Z",
+      "processed_at": "2026-12-23T23:59:08.957200+00:00"
+    },
+    {
+      "title": "You Probably Can't Marry Everyone In Fable (But You Can Try) - Game Informer",
+      "source": {
+        "name": "Gameinformer.com"
+      },
+      "description": "We spoke with the team at Playground Games about romance in Fable, who you can marry, and how many k...",
+      "url": "https://gameinformer.com/exclusive/2026/12/21/you-probably-cant-marry-everyone-in-fable-but-you-can-try",
+      "publishedAt": "2026-12-22T18:15:00Z",
+      "processed_at": "2026-12-23T23:59:08.957200+00:00"
     },
     {
       "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026 - The Verge",
@@ -40,70 +90,10 @@
       "description": "Steam’s Winter Sale runs through January 4th, offering PC gamers a chance to save on everything from...",
       "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
       "publishedAt": "2026-12-22T17:49:44Z",
-      "processed_at": "2026-12-23T19:47:56.371339+00:00"
-    },
-    {
-      "title": "iPhone 18, iPhone 18e, and iPhone Air 2 Designs Revealed in Massive Leak - Gizmodo",
-      "source": {
-        "name": "Gizmodo.com"
-      },
-      "description": "A massive design leak is giving us a peek at the iPhone 18, iPhone 18e, and iPhone Air 2 months ahea...",
-      "url": "https://gizmodo.com/iphone-18-leak-iphone-18e-iphone-air-2-2000855205",
-      "publishedAt": "2026-12-22T17:30:55Z",
-      "processed_at": "2026-12-23T19:47:56.371339+00:00"
-    },
-    {
-      "title": "Castlevania Artist Ayami Kojima Is Re-Teaming With Koji Igarashi For Bloodstained: The Scarlet Engagement Art - Game Informer",
-      "source": {
-        "name": "Gameinformer.com"
-      },
-      "description": "Ayami Kojima did the iconic character art for games like Castlevania: Symphony of the Night and Aris...",
-      "url": "https://gameinformer.com/exclusive/2026/12/22/castlevania-artist-ayami-kojima-is-re-teaming-with-koji-igarashi-for",
-      "publishedAt": "2026-12-22T16:55:00Z",
-      "processed_at": "2026-12-23T19:47:56.371339+00:00"
-    },
-    {
-      "title": "Apple Expected to Release These 18 New Products Next Year - MacRumors",
-      "source": {
-        "name": "MacRumors"
-      },
-      "description": "Following a jam-packed September to December that saw Apple unveil the iPhone Duo, HomeView, MacBook...",
-      "url": "https://www.macrumors.com/2026/12/22/18-new-apple-products-coming-next-year/",
-      "publishedAt": "2026-12-22T16:30:52Z",
-      "processed_at": "2026-12-23T19:47:56.371339+00:00"
-    },
-    {
-      "title": "Exclusive: A closer look at One UI 9.5's upcoming AI-powered Proactive Assistance feature - SamMobile",
-      "source": {
-        "name": "SamMobile"
-      },
-      "description": "Samsung's upcoming feature in One UI 9.5 called Proactive Assistance appears to use Gemini to analys...",
-      "url": "https://www.sammobile.com/news/samsung-ai-powered-proactive-assistance-feature-closer-look/",
-      "publishedAt": "2026-12-22T16:17:00Z",
-      "processed_at": "2026-12-23T19:47:56.371339+00:00"
-    },
-    {
-      "title": "Christmas Countdown 22: The Necromunda timeline - Warhammer Community",
-      "source": {
-        "name": "Warhammer-community.com"
-      },
-      "description": "Catch up with the history of the infamous planet....",
-      "url": "https://www.warhammer-community.com/articles/w0vkmadm/christmas-countdown-22-the-necromunda-timeline",
-      "publishedAt": "2026-12-22T15:56:19Z",
-      "processed_at": "2026-12-23T19:47:56.371339+00:00"
-    },
-    {
-      "title": "Astartes II: Into the space hulk - Warhammer Community",
-      "source": {
-        "name": "Warhammer-community.com"
-      },
-      "description": "A look at the environments in the new Warhammer 40,000 animation....",
-      "url": "https://www.warhammer-community.com/articles/mo2i7wdq/astartes-ii-into-the-space-hulk",
-      "publishedAt": "2026-12-22T14:56:02Z",
-      "processed_at": "2026-12-23T19:47:56.371339+00:00"
+      "processed_at": "2026-12-23T23:59:08.957200+00:00"
     }
   ],
-  "lastUpdated": "2026-12-23T19:47:56.371400+00:00",
+  "lastUpdated": "2026-12-23T23:59:08.957255+00:00",
   "source": "NewsAPI",
   "metadata": {
     "processed_by": "GitHub Actions",
