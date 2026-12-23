@@ -1,16 +1,86 @@
 {
   "status": "success",
-  "totalResults": 10,
+  "totalResults": 9,
   "articles": [
+    {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks - The Hacker News",
+      "source": {
+        "name": "Internet"
+      },
+      "description": "Apple patches CVE-2026-145459, an iOS code execution flaw that may have been exploited in sophistica...",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "publishedAt": "2026-12-22T02:39:00Z",
+      "processed_at": "2026-12-23T05:07:06.079977+00:00"
+    },
+    {
+      "title": "You Can Claim These Free Steam Games in December 2026 - Forbes",
+      "source": {
+        "name": "Forbes"
+      },
+      "description": "",
+      "url": "https://www.forbes.com/sites/brianmazique/2026/12/21/pc-players-can-grab-these-free-steam-games-and-holiday-giveaways-before-december-ends/",
+      "publishedAt": "2026-12-22T00:39:13Z",
+      "processed_at": "2026-12-23T05:07:06.079977+00:00"
+    },
+    {
+      "title": "Samsung’s New Soundbar Floods Your Floor With Sound - Gizmodo",
+      "source": {
+        "name": "Gizmodo.com"
+      },
+      "description": "Samsung's new soundbar has a bottom channel that complements height channels and augments footsteps ...",
+      "url": "https://gizmodo.com/samsung-soundbar-q1000j-2000854868",
+      "publishedAt": "2026-12-21T23:01:43Z",
+      "processed_at": "2026-12-23T05:07:06.079977+00:00"
+    },
+    {
+      "title": "1972 Oldsmobile 442 Hardtop in Pinehurst Green Heads to Bring a Trailer With a 455 Rocket V8 - stupidDOPE",
+      "source": {
+        "name": "Stupiddope.com"
+      },
+      "description": "",
+      "url": "https://stupiddope.com/2026/12/1972-oldsmobile-442-hardtop-coupe-bring-a-trailer-lot-280911/",
+      "publishedAt": "2026-12-21T22:56:47Z",
+      "processed_at": "2026-12-23T05:07:06.079977+00:00"
+    },
     {
       "title": "Essay | Why Scientists Believe a Multiverse Is Possible - WSJ",
       "source": {
         "name": "The Wall Street Journal"
       },
-      "description": "",
+      "description": "The quantum physics underlying one of the universe’s most out-there theories...",
       "url": "https://www.wsj.com/science/physics/the-real-quantum-physics-behind-hollywoods-multiverse-obsession-fd59bc36",
       "publishedAt": "2026-12-21T22:31:32Z",
-      "processed_at": "2026-12-22T23:41:43.715241+00:00"
+      "processed_at": "2026-12-23T05:07:06.079977+00:00"
+    },
+    {
+      "title": "Final Fantasy X Is The Platonic Ideal Of A Final Fantasy Game - Kotaku",
+      "source": {
+        "name": "Kotaku"
+      },
+      "description": "25 years later, it’s still Square Enix’s best...",
+      "url": "https://kotaku.com/final-fantasy-x-is-the-platonic-ideal-of-a-final-fantasy-game-2001011743",
+      "publishedAt": "2026-12-21T22:20:45Z",
+      "processed_at": "2026-12-23T05:07:06.079977+00:00"
+    },
+    {
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards - The Verge",
+      "source": {
+        "name": "The Verge"
+      },
+      "description": "Linux 7.4 was released, enabling HDMI 2.1 on AMD GPUs and adding support for more Apple and Qualcomm...",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "publishedAt": "2026-12-21T21:42:20Z",
+      "processed_at": "2026-12-23T05:07:06.079977+00:00"
+    },
+    {
+      "title": "Apple's 2026 Product of the Year - MacRumors",
+      "source": {
+        "name": "MacRumors"
+      },
+      "description": "It was a big year for Apple, with the transition from Tim Cook to John Ternus and the release of a l...",
+      "url": "https://www.macrumors.com/2026/12/21/apple-2026-product-of-the-year/",
+      "publishedAt": "2026-12-21T21:04:10Z",
+      "processed_at": "2026-12-23T05:07:06.079977+00:00"
     },
     {
       "title": "Galaxy S27 Ultra Release Date: Samsung’s Price Problem Gets Worse - Forbes",
@@ -20,90 +90,10 @@
       "description": "",
       "url": "https://www.forbes.com/sites/jaymcgregor/2026/12/21/samsung-galaxy-s27-ultra-ram-storage-price-galaxy-s27-pro-display/",
       "publishedAt": "2026-12-21T20:38:00Z",
-      "processed_at": "2026-12-22T23:41:43.715241+00:00"
-    },
-    {
-      "title": "Update Now: iOS 27.3.1 Fixes Flaw Possibly Used in Attacks - MacRumors",
-      "source": {
-        "name": "MacRumors"
-      },
-      "description": "iOS 27.3.1 and iPadOS 27.3.1 fix a vulnerability that Apple says may have been used in a sophisticat...",
-      "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
-      "publishedAt": "2026-12-21T19:54:56Z",
-      "processed_at": "2026-12-22T23:41:43.715241+00:00"
-    },
-    {
-      "title": "Google Home update brings big Automations upgrade, Nest Cam video improvements - 9to5Google",
-      "source": {
-        "name": "9to5google.com"
-      },
-      "description": "Just a few days after its last update, Google Home is rolling out another update with a big upgrade ...",
-      "url": "http://9to5google.com/2026/12/21/google-home-automations-help-me-create-update/",
-      "publishedAt": "2026-12-21T19:15:00Z",
-      "processed_at": "2026-12-22T23:41:43.715241+00:00"
-    },
-    {
-      "title": "Samoa Joe's 2026 Gaming Yearbook - Giant Bomb",
-      "source": {
-        "name": "Giantbomb.com"
-      },
-      "description": "Samoa Joe's 2026 Gaming Yearbook - A guest list for GiantBomb.com's 2026 Game of the Year extravagan...",
-      "url": "https://giantbomb.com/articles/samoa-joes-2026-gaming-yearbook",
-      "publishedAt": "2026-12-21T19:00:00Z",
-      "processed_at": "2026-12-22T23:41:43.715241+00:00"
-    },
-    {
-      "title": "Nintendo’s Holiday Sale Is Now Live and Full of Must-Play Hits - Polygon.com",
-      "source": {
-        "name": "Polygon"
-      },
-      "description": "Nintendo's Play the Hits holiday sale is now live on the Switch and Switch 2 eShop and includes hund...",
-      "url": "https://www.polygon.com/nintendo-switch-eshop-holiday-sale-2026/",
-      "publishedAt": "2026-12-21T18:49:14Z",
-      "processed_at": "2026-12-22T23:41:43.715241+00:00"
-    },
-    {
-      "title": "Mysterious Creator Behind 2025 Steam Hit Megabonk Finally Reveals Himself And Tells People To Pirate The Game - Kotaku",
-      "source": {
-        "name": "Kotaku"
-      },
-      "description": "Some online had correctly theorized YouTuber DaniDev was behind the popular Steam hit...",
-      "url": "https://kotaku.com/mysterious-creator-behind-2025-steam-hit-megabonk-finally-reveals-himself-and-tells-people-to-pirate-the-game-2001011729",
-      "publishedAt": "2026-12-21T18:30:25Z",
-      "processed_at": "2026-12-22T23:41:43.715241+00:00"
-    },
-    {
-      "title": "Samsung’s new mobile chief wants to focus on existing Galaxy owners first - 9to5Google",
-      "source": {
-        "name": "9to5google.com"
-      },
-      "description": "Samsung has a new man in charge of its mobile division and, in a new letter, Won-Joon Choi outlines ...",
-      "url": "http://9to5google.com/2026/12/21/samsung-galaxy-owners-first-letter/",
-      "publishedAt": "2026-12-21T18:05:00Z",
-      "processed_at": "2026-12-22T23:41:43.715241+00:00"
-    },
-    {
-      "title": "Snap’s CEO wants us to stop staring at our phones. His solution? $2,200 glasses. - NBC News",
-      "source": {
-        "name": "NBC News"
-      },
-      "description": "Evan Spiegel thinks we spend too much time staring down at our phones....",
-      "url": "https://www.nbcnews.com/tech/tech-news/snaps-ceo-evan-spiegel-wants-us-stop-staring-phones-solution-2200-glas-rcna615322",
-      "publishedAt": "2026-12-21T17:00:41Z",
-      "processed_at": "2026-12-22T23:41:43.715241+00:00"
-    },
-    {
-      "title": "Imran Khan's Top 11 Games of 2026 - Giant Bomb",
-      "source": {
-        "name": "Giantbomb.com"
-      },
-      "description": "Imran Khan's Top 11 Games of 2026 - A guest list for GiantBomb.com's 2026 Game of the Year extravaga...",
-      "url": "https://giantbomb.com/articles/imran-khans-top-11-games-of-2026",
-      "publishedAt": "2026-12-21T17:00:00Z",
-      "processed_at": "2026-12-22T23:41:43.715241+00:00"
+      "processed_at": "2026-12-23T05:07:06.079977+00:00"
     }
   ],
-  "lastUpdated": "2026-12-22T23:41:43.715307+00:00",
+  "lastUpdated": "2026-12-23T05:07:06.080043+00:00",
   "source": "NewsAPI",
   "metadata": {
     "processed_by": "GitHub Actions",
