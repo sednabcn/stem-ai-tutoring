@@ -1,99 +1,109 @@
 {
   "status": "success",
-  "totalResults": 9,
+  "totalResults": 10,
   "articles": [
     {
-      "title": "Major Xbox Network outage leaves players unable to sign in or play games online - TrueAchievements",
+      "title": "21 New Mountain Bikes and eMTBs That May Tempt You in 2027 - Pinkbike",
       "source": {
-        "name": "TrueAchievements"
+        "name": "Pinkbike.com"
       },
-      "description": "",
-      "url": "https://www.trueachievements.com/news/xbox-network-outage-down-december-2026",
-      "publishedAt": "2026-12-22T11:24:27Z",
-      "processed_at": "2026-12-23T13:15:23.341488+00:00"
+      "description": "Not too many tea leaves were harmed in the making of this article....",
+      "url": "https://www.pinkbike.com/news/22-new-bikes-and-ebikes-that-may-tempt-you-in-2027.html",
+      "publishedAt": "2026-12-22T19:08:19Z",
+      "processed_at": "2026-12-23T19:47:56.371339+00:00"
     },
     {
-      "title": "Can Microsoft Finally ‘De-Enshittify’ Windows 11? - Gizmodo",
+      "title": "Adam Cole's Top 10 Games of 2026 - Giant Bomb",
+      "source": {
+        "name": "Giantbomb.com"
+      },
+      "description": "Adam Cole's Top 10 Games of 2026 - A guest list for GiantBomb.com's 2026 Game of the Year extravagan...",
+      "url": "https://giantbomb.com/articles/adam-coles-top-10-games-of-2026",
+      "publishedAt": "2026-12-22T19:00:00Z",
+      "processed_at": "2026-12-23T19:47:56.371339+00:00"
+    },
+    {
+      "title": "GTA VI’s Best Ending Is Better Than Its Worst Chapter - Aftermath",
+      "source": {
+        "name": "Aftermath.site"
+      },
+      "description": "GTA VI isn't without its faults...",
+      "url": "https://aftermath.site/gta-6-grand-theft-auto-vi-ending/",
+      "publishedAt": "2026-12-22T17:57:19Z",
+      "processed_at": "2026-12-23T19:47:56.371339+00:00"
+    },
+    {
+      "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026 - The Verge",
+      "source": {
+        "name": "The Verge"
+      },
+      "description": "Steam’s Winter Sale runs through January 4th, offering PC gamers a chance to save on everything from...",
+      "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+      "publishedAt": "2026-12-22T17:49:44Z",
+      "processed_at": "2026-12-23T19:47:56.371339+00:00"
+    },
+    {
+      "title": "iPhone 18, iPhone 18e, and iPhone Air 2 Designs Revealed in Massive Leak - Gizmodo",
       "source": {
         "name": "Gizmodo.com"
       },
-      "description": "",
-      "url": "https://gizmodo.com/microsoft-windows-11-fixes-2000854273",
-      "publishedAt": "2026-12-22T11:00:00Z",
-      "processed_at": "2026-12-23T13:15:23.341488+00:00"
+      "description": "A massive design leak is giving us a peek at the iPhone 18, iPhone 18e, and iPhone Air 2 months ahea...",
+      "url": "https://gizmodo.com/iphone-18-leak-iphone-18e-iphone-air-2-2000855205",
+      "publishedAt": "2026-12-22T17:30:55Z",
+      "processed_at": "2026-12-23T19:47:56.371339+00:00"
     },
     {
-      "title": "LPDIMM Memory Integrates LPDDR5 DRAM on Pluggable SODIMM Sticks, Brings 20% Lower Cost & 60% Power Reduction While Offering Similar or Better Performance - Wccftech",
+      "title": "Castlevania Artist Ayami Kojima Is Re-Teaming With Koji Igarashi For Bloodstained: The Scarlet Engagement Art - Game Informer",
       "source": {
-        "name": "Wccftech"
+        "name": "Gameinformer.com"
       },
-      "description": "Longsys developed a new memory form factor which it's calling LPDIMM, as it combines LPDDR5 DRAM wit...",
-      "url": "https://wccftech.com/lpdimm-memory-lpddr5-dram-pluggable-sodimm-sticks-lower-cost-better-performance/",
-      "publishedAt": "2026-12-22T07:25:44Z",
-      "processed_at": "2026-12-23T13:15:23.341488+00:00"
+      "description": "Ayami Kojima did the iconic character art for games like Castlevania: Symphony of the Night and Aris...",
+      "url": "https://gameinformer.com/exclusive/2026/12/22/castlevania-artist-ayami-kojima-is-re-teaming-with-koji-igarashi-for",
+      "publishedAt": "2026-12-22T16:55:00Z",
+      "processed_at": "2026-12-23T19:47:56.371339+00:00"
     },
     {
-      "title": "Metacritic Reveals \"The Worst Video Games Of 2026\" - Nintendo Life",
+      "title": "Apple Expected to Release These 18 New Products Next Year - MacRumors",
       "source": {
-        "name": "Nintendo Life"
+        "name": "MacRumors"
       },
-      "description": "Did you play any of these games?...",
-      "url": "https://www.nintendolife.com/news/2026/12/metacritic-reveals-the-worst-video-games-of-2026",
-      "publishedAt": "2026-12-22T06:30:00Z",
-      "processed_at": "2026-12-23T13:15:23.341488+00:00"
+      "description": "Following a jam-packed September to December that saw Apple unveil the iPhone Duo, HomeView, MacBook...",
+      "url": "https://www.macrumors.com/2026/12/22/18-new-apple-products-coming-next-year/",
+      "publishedAt": "2026-12-22T16:30:52Z",
+      "processed_at": "2026-12-23T19:47:56.371339+00:00"
     },
     {
-      "title": "Galaxy S27's Exynos 2700 chip goes official with up to 33% more powerful GPU - SamMobile",
+      "title": "Exclusive: A closer look at One UI 9.5's upcoming AI-powered Proactive Assistance feature - SamMobile",
       "source": {
         "name": "SamMobile"
       },
-      "description": "Samsung unveils the 2nm Exynos 2700 with up to 19% faster CPU, 50% better AI efficiency, 8K APV vide...",
-      "url": "https://www.sammobile.com/news/galaxy-s27-exynos-2700-chip-official-33-percent-more-powerful-gpu/",
-      "publishedAt": "2026-12-22T03:44:00Z",
-      "processed_at": "2026-12-23T13:15:23.341488+00:00"
+      "description": "Samsung's upcoming feature in One UI 9.5 called Proactive Assistance appears to use Gemini to analys...",
+      "url": "https://www.sammobile.com/news/samsung-ai-powered-proactive-assistance-feature-closer-look/",
+      "publishedAt": "2026-12-22T16:17:00Z",
+      "processed_at": "2026-12-23T19:47:56.371339+00:00"
     },
     {
-      "title": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns - Nintendo Life",
+      "title": "Christmas Countdown 22: The Necromunda timeline - Warhammer Community",
       "source": {
-        "name": "Nintendo Life"
+        "name": "Warhammer-community.com"
       },
-      "description": "Here are the best-selling games of November in the US...",
-      "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
-      "publishedAt": "2026-12-22T03:30:00Z",
-      "processed_at": "2026-12-23T13:15:23.341488+00:00"
+      "description": "Catch up with the history of the infamous planet....",
+      "url": "https://www.warhammer-community.com/articles/w0vkmadm/christmas-countdown-22-the-necromunda-timeline",
+      "publishedAt": "2026-12-22T15:56:19Z",
+      "processed_at": "2026-12-23T19:47:56.371339+00:00"
     },
     {
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks - The Hacker News",
+      "title": "Astartes II: Into the space hulk - Warhammer Community",
       "source": {
-        "name": "Internet"
+        "name": "Warhammer-community.com"
       },
-      "description": "Apple patches CVE-2026-145459, an iOS code execution flaw that may have been exploited in sophistica...",
-      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "publishedAt": "2026-12-22T02:39:00Z",
-      "processed_at": "2026-12-23T13:15:23.341488+00:00"
-    },
-    {
-      "title": "Asus ROG Announce a Range of Exciting New OLED Monitors for CES 2027 - TFTCentral",
-      "source": {
-        "name": "Tftcentral.co.uk"
-      },
-      "description": "All the latest news and announcements from Asus from CES 2027, including loads of new OLED monitors ...",
-      "url": "https://tftcentral.co.uk/articles/asus-rog-announce-a-range-of-exciting-new-oled-monitors-for-ces-2027",
-      "publishedAt": "2026-12-22T02:00:00Z",
-      "processed_at": "2026-12-23T13:15:23.341488+00:00"
-    },
-    {
-      "title": "You Can Claim These Free Steam Games in December 2026 - Forbes",
-      "source": {
-        "name": "Forbes"
-      },
-      "description": "",
-      "url": "https://www.forbes.com/sites/brianmazique/2026/12/21/pc-players-can-grab-these-free-steam-games-and-holiday-giveaways-before-december-ends/",
-      "publishedAt": "2026-12-22T00:39:13Z",
-      "processed_at": "2026-12-23T13:15:23.341488+00:00"
+      "description": "A look at the environments in the new Warhammer 40,000 animation....",
+      "url": "https://www.warhammer-community.com/articles/mo2i7wdq/astartes-ii-into-the-space-hulk",
+      "publishedAt": "2026-12-22T14:56:02Z",
+      "processed_at": "2026-12-23T19:47:56.371339+00:00"
     }
   ],
-  "lastUpdated": "2026-12-23T13:15:23.341541+00:00",
+  "lastUpdated": "2026-12-23T19:47:56.371400+00:00",
   "source": "NewsAPI",
   "metadata": {
     "processed_by": "GitHub Actions",
