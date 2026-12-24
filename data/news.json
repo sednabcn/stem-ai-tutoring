@@ -1,89 +1,109 @@
 {
   "status": "success",
-  "totalResults": 8,
+  "totalResults": 10,
   "articles": [
     {
-      "title": "Sonic Racing: CrossWorlds DLC ‘EVANGELION Pack’ launches January 13, 2027 - Gematsu",
+      "title": "The last-minute gift guide for a tech nerd who already has everything - 9to5Google",
+      "source": {
+        "name": "9to5google.com"
+      },
+      "description": "Gifting is definitely more of an art than a science, so we’ve rounded up a handful of our favorite p...",
+      "url": "http://9to5google.com/2026/12/23/some-gifts-that-might-be-perfect-for-the-tech-nerd-who-already-has-everything/",
+      "publishedAt": "2026-12-23T13:41:00Z",
+      "processed_at": "2026-12-24T13:25:29.630239+00:00"
+    },
+    {
+      "title": "Return to Tallarn with the new Journal Tactica - Warhammer Community",
+      "source": {
+        "name": "Warhammer-community.com"
+      },
+      "description": "The Warhammer: The Horus Heresy Studio chats about the new rules supplement....",
+      "url": "https://www.warhammer-community.com/articles/f85xplor/return-to-tallarn-with-the-new-journal-tactica",
+      "publishedAt": "2026-12-23T12:56:08Z",
+      "processed_at": "2026-12-24T13:25:29.630239+00:00"
+    },
+    {
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers - The Hacker News",
+      "source": {
+        "name": "Internet"
+      },
+      "description": "In tests, a DNSSEC flaw let BIND, Knot Resolver and PowerDNS Recursor mark forged addresses for none...",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "publishedAt": "2026-12-23T12:56:00Z",
+      "processed_at": "2026-12-24T13:25:29.630239+00:00"
+    },
+    {
+      "title": "Ars Technica’s top video games of 2026 - Ars Technica",
+      "source": {
+        "name": "Ars Technica"
+      },
+      "description": "Wait, were there games released this year that weren't GTA VI?...",
+      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+      "publishedAt": "2026-12-23T12:00:48Z",
+      "processed_at": "2026-12-24T13:25:29.630239+00:00"
+    },
+    {
+      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users - CNBC",
+      "source": {
+        "name": "CNBC"
+      },
+      "description": "AI developers are betting they can convince users and businesses that their new voice capabilities a...",
+      "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+      "publishedAt": "2026-12-23T12:00:01Z",
+      "processed_at": "2026-12-24T13:25:29.630239+00:00"
+    },
+    {
+      "title": "Ex-Rockstar Dev Says AI Makes Grand Theft Auto VI the Last “90% Human-Engineered” Game, as a “GTA-Lite” Nears in 18 Months - Wccftech",
+      "source": {
+        "name": "Wccftech"
+      },
+      "description": "Ex-Rockstar dev Joe Rubino says Grand Theft Auto VI may be the last 90% human-engineered game and pr...",
+      "url": "https://wccftech.com/ex-rockstar-dev-ai-grand-theft-auto-vi-last-human-engineered-game/",
+      "publishedAt": "2026-12-23T11:48:34Z",
+      "processed_at": "2026-12-24T13:25:29.630239+00:00"
+    },
+    {
+      "title": "Apple just revealed how much babying its iPhone Duo needs - PhoneArena",
+      "source": {
+        "name": "PhoneArena"
+      },
+      "description": "",
+      "url": "https://www.phonearena.com/news/steps-to-take-care-of-iphone-duo_id185737",
+      "publishedAt": "2026-12-23T07:35:07Z",
+      "processed_at": "2026-12-24T13:25:29.630239+00:00"
+    },
+    {
+      "title": "Hollow Knight: Silksong free expansion ‘Steelslayer’ announced - Gematsu",
       "source": {
         "name": "Gematsu"
       },
-      "description": "Sonic Racing: CrossWorlds downloadable content “EVANGELION Pack” will launch on January 13, 2027, SE...",
-      "url": "https://www.gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027",
-      "publishedAt": "2026-12-23T00:29:55Z",
-      "processed_at": "2026-12-24T05:51:41.616428+00:00"
+      "description": "Team Cherry has announced Hollow Knight: Silksong free expansion “Steelslayer.” It will launch in 20...",
+      "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+      "publishedAt": "2026-12-23T05:19:19Z",
+      "processed_at": "2026-12-24T13:25:29.630239+00:00"
     },
     {
-      "title": "The 6 things we want most from GTA 6 Online - PC Gamer",
-      "source": {
-        "name": "PC Gamer"
-      },
-      "description": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles....",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
-      "publishedAt": "2026-12-23T00:18:56Z",
-      "processed_at": "2026-12-24T05:51:41.616428+00:00"
-    },
-    {
-      "title": "\"2026 Is Gonna Be My Year\": 40 Painfully Relatable Memes About How It Actually Turned Out - Bored Panda",
-      "source": {
-        "name": "Boredpanda.com"
-      },
-      "description": "On December 31, 2025, millions of people welcomed the new year convinced that their lives were final...",
-      "url": "https://www.boredpanda.com/painfully-relatable-memes-about-how-2026-turned-out/",
-      "publishedAt": "2026-12-22T23:15:00Z",
-      "processed_at": "2026-12-24T05:51:41.616428+00:00"
-    },
-    {
-      "title": "Microsoft Isn’t Done Cutting Windows 11’s RAM Usage, With More Optimizations Coming In January 2027 Alongside Welcome Quality-Of-Life Improvements - Wccftech",
-      "source": {
-        "name": "Wccftech"
-      },
-      "description": "Microsoft will test further Windows 11 RAM usage reductions in January 2027, alongside ongoing impro...",
-      "url": "https://wccftech.com/microsoft-isnt-done-cutting-windows-11s-ram-usage-with-more-optimizations-coming-in-january-2027-alongside-welcome-quality-of-life-improvements/",
-      "publishedAt": "2026-12-22T22:00:19Z",
-      "processed_at": "2026-12-24T05:51:41.616428+00:00"
-    },
-    {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month - TechCrunch",
-      "source": {
-        "name": "TechCrunch"
-      },
-      "description": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premiu...",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "publishedAt": "2026-12-22T21:13:30Z",
-      "processed_at": "2026-12-24T05:51:41.616428+00:00"
-    },
-    {
-      "title": "Saber’s CEO talks unfiltered about Star Wars: Knights of the Old Republic remakes, their mysterious Jurassic Park game and more - Game File | Stephen Totilo",
-      "source": {
-        "name": "Gamefile.news"
-      },
-      "description": "We even briefly discussed the future of SnowRunner....",
-      "url": "https://www.gamefile.news/p/sabers-ceo-on-kotor-remake-jurassic-park-survival-turok",
-      "publishedAt": "2026-12-22T19:48:46Z",
-      "processed_at": "2026-12-24T05:51:41.616428+00:00"
-    },
-    {
-      "title": "Epic’s Daniel Vogel Used AI GPT-Ada to Build an Impressive Unreal Engine 5.9 Recreation of Malé in Four Days After His GTA VI Claim Drew Flak - Wccftech",
-      "source": {
-        "name": "Wccftech"
-      },
-      "description": "Epic's Daniel Vogel put his GTA VI AI claim to the test, building an Unreal Engine 5.9 recreation of...",
-      "url": "https://wccftech.com/epic-daniel-vogel-ai-gpt-ada-male-maldives-gta-6/",
-      "publishedAt": "2026-12-22T19:45:00Z",
-      "processed_at": "2026-12-24T05:51:41.616428+00:00"
-    },
-    {
-      "title": "60+ Of The Best Switch 1 & 2 Games Discounted In Nintendo's 'Play The Hits' Sale (North America) - Nintendo Life",
+      "title": "Sonic Racing: CrossWorlds X Evangelion Year Two DLC Launches Next Month - Nintendo Life",
       "source": {
         "name": "Nintendo Life"
       },
-      "description": "Every game we scored 9/10 or higher...",
-      "url": "https://www.nintendolife.com/guides/60plus-of-the-best-switch-1-and-2-games-discounted-in-nintendos-play-the-hits-sale-north-america",
-      "publishedAt": "2026-12-22T19:41:17Z",
-      "processed_at": "2026-12-24T05:51:41.616428+00:00"
+      "description": "\"Drift through Tokyo-III\"...",
+      "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month",
+      "publishedAt": "2026-12-23T03:45:00Z",
+      "processed_at": "2026-12-24T13:25:29.630239+00:00"
+    },
+    {
+      "title": "Resident Evil Requiem Producer Shares New Details About Echoes of Spencer - GamerBraves",
+      "source": {
+        "name": "Gamerbraves.com"
+      },
+      "description": "",
+      "url": "https://www.gamerbraves.com/resident-evil-requiem-producer-shares-new-details-about-echoes-of-spencer/",
+      "publishedAt": "2026-12-23T03:24:14Z",
+      "processed_at": "2026-12-24T13:25:29.630239+00:00"
     }
   ],
-  "lastUpdated": "2026-12-24T05:51:41.616492+00:00",
+  "lastUpdated": "2026-12-24T13:25:29.630300+00:00",
   "source": "NewsAPI",
   "metadata": {
     "processed_by": "GitHub Actions",
