@@ -1,7 +1,27 @@
 {
   "status": "success",
-  "totalResults": 9,
+  "totalResults": 10,
   "articles": [
+    {
+      "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying - CNBC",
+      "source": {
+        "name": "CNBC"
+      },
+      "description": "Wall Street is bullish on SpaceX following the space company's successful catch of two parts of one ...",
+      "url": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
+      "publishedAt": "2026-12-23T18:09:00Z",
+      "processed_at": "2026-12-24T23:57:02.142492+00:00"
+    },
+    {
+      "title": "Eyepatch Wolf’s #11 to #2 Games of 2026 - Giant Bomb",
+      "source": {
+        "name": "Giantbomb.com"
+      },
+      "description": "Eyepatch Wolf’s #11 to #2 Games of 2026 - A guest list for GiantBomb.com's 2026 Game of the Year ext...",
+      "url": "https://giantbomb.com/articles/eyepatch-wolfs-11-to-2-games-of-2026",
+      "publishedAt": "2026-12-23T18:00:00Z",
+      "processed_at": "2026-12-24T23:57:02.142492+00:00"
+    },
     {
       "title": "Roku's home screen is recommending Fox apps following acquisition - Ars Technica",
       "source": {
@@ -10,7 +30,37 @@
       "description": "Users can opt out of recommendations....",
       "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
       "publishedAt": "2026-12-23T17:20:38Z",
-      "processed_at": "2026-12-24T19:49:13.899702+00:00"
+      "processed_at": "2026-12-24T23:57:02.142492+00:00"
+    },
+    {
+      "title": "Amazon's Winter Sale just dropped — Shop the deals up to 65% off - Fox News",
+      "source": {
+        "name": "Fox News"
+      },
+      "description": "Amazon's Winter Sale cuts prices up to 65% off until Jan. 11. Deals include $200 off the Dyson AirWr...",
+      "url": "https://www.foxnews.com/deals/amazon-winter-sale",
+      "publishedAt": "2026-12-23T16:57:05Z",
+      "processed_at": "2026-12-24T23:57:02.142492+00:00"
+    },
+    {
+      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over - The Verge",
+      "source": {
+        "name": "The Verge"
+      },
+      "description": "If you get distracted in the kitchen Samsung has a new cooktop enroute that will keep an eye on pots...",
+      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+      "publishedAt": "2026-12-23T16:46:55Z",
+      "processed_at": "2026-12-24T23:57:02.142492+00:00"
+    },
+    {
+      "title": "I found a web-based Gmail alternative ahead of Google's January 2027 changes - Android Police",
+      "source": {
+        "name": "Android Police"
+      },
+      "description": "A browser-based alternative to Gmail...",
+      "url": "https://www.androidpolice.com/browser-based-alternative-for-gmail/",
+      "publishedAt": "2026-12-23T16:00:10Z",
+      "processed_at": "2026-12-24T23:57:02.142492+00:00"
     },
     {
       "title": "Dylan Bakalar's Top 10 Games of 2026 - Giant Bomb",
@@ -20,7 +70,7 @@
       "description": "Dylan Bakalar's Top 10 Games of 2026 - A guest list for GiantBomb.com's 2026 Game of the Year extrav...",
       "url": "https://giantbomb.com/articles/dylan-bakalars-top-10-games-of-2026",
       "publishedAt": "2026-12-23T16:00:00Z",
-      "processed_at": "2026-12-24T19:49:13.899702+00:00"
+      "processed_at": "2026-12-24T23:57:02.142492+00:00"
     },
     {
       "title": "Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes - 9to5Mac",
@@ -30,70 +80,30 @@
       "description": "Here are the latest leaks about iPhone Duo 2 and lower-end iPhone 20 Pro models, all of which are ex...",
       "url": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes/",
       "publishedAt": "2026-12-23T15:59:00Z",
-      "processed_at": "2026-12-24T19:49:13.899702+00:00"
+      "processed_at": "2026-12-24T23:57:02.142492+00:00"
     },
     {
-      "title": "29-Year-Old Video Game ROM Site Gets Taken Offline By AI Malware Attack - Kotaku",
-      "source": {
-        "name": "Kotaku"
-      },
-      "description": "Vimm's Lair is telling users to reinstall Windows and change their passwords...",
-      "url": "https://kotaku.com/29-year-old-video-game-rom-site-gets-taken-offline-by-ai-malware-attack-2001012935",
-      "publishedAt": "2026-12-23T15:30:08Z",
-      "processed_at": "2026-12-24T19:49:13.899702+00:00"
-    },
-    {
-      "title": "iPhone 20 Pro: Three new features coming next year - 9to5Mac",
-      "source": {
-        "name": "9to5Mac"
-      },
-      "description": "Apple has a big iPhone update coming next year for the product's 20th anniversary. Here are three ru...",
-      "url": "https://9to5mac.com/2026/12/23/iphone-20-pro-three-new-features-coming-next-year/",
-      "publishedAt": "2026-12-23T15:19:00Z",
-      "processed_at": "2026-12-24T19:49:13.899702+00:00"
-    },
-    {
-      "title": "I found the year’s 10 best product launches from Anker, Dyson, Technics and more - CNN",
-      "source": {
-        "name": "CNN"
-      },
-      "description": "I’ve covered over 350 product launches in 2026. To give you a recap on the year’s most exciting new ...",
-      "url": "https://www.cnn.com/cnn-underscored/reviews/best-product-launches-2026",
-      "publishedAt": "2026-12-23T15:00:00Z",
-      "processed_at": "2026-12-24T19:49:13.899702+00:00"
-    },
-    {
-      "title": "Resident Evil Requiem's Grace Becomes the Fourth Member of Babymetal in PS5 DLC - Push Square",
+      "title": "Jury's Still Out in This New Tomb Raider PS5 Greece Gameplay - Push Square",
       "source": {
         "name": "Push Square"
       },
-      "description": "Ratatata...",
-      "url": "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc",
-      "publishedAt": "2026-12-23T15:00:00Z",
-      "processed_at": "2026-12-24T19:49:13.899702+00:00"
+      "description": "It looks fine...",
+      "url": "https://www.pushsquare.com/news/2026/12/jurys-still-out-in-this-new-tomb-raider-ps5-greece-gameplay",
+      "publishedAt": "2026-12-23T15:30:00Z",
+      "processed_at": "2026-12-24T23:57:02.142492+00:00"
     },
     {
-      "title": "A new Warhammer animation – and YOU decide who’s in it - Warhammer Community",
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware - The Hacker News",
       "source": {
-        "name": "Warhammer-community.com"
+        "name": "Internet"
       },
-      "description": "Warhammer+ subscribers get to have a say on who they want to see....",
-      "url": "https://www.warhammer-community.com/articles/9wshzkwp/a-new-warhammer-animation-and-you-decide-whos-in-it",
-      "publishedAt": "2026-12-23T14:56:08Z",
-      "processed_at": "2026-12-24T19:49:13.899702+00:00"
-    },
-    {
-      "title": "Developers Co-Opted Cozy Gaming More Than Ever In 2026 - Kotaku",
-      "source": {
-        "name": "Kotaku"
-      },
-      "description": "Games ranging from Heartopia to Petit Planet embraced divisive mechanics in a stark contrast to fan-...",
-      "url": "https://kotaku.com/2026-was-an-abysmal-year-for-cozy-gaming-2001012324",
-      "publishedAt": "2026-12-23T14:37:56Z",
-      "processed_at": "2026-12-24T19:49:13.899702+00:00"
+      "description": "An attacker used the AI tool PentestCode to compromise five gaming and software sites and redirect d...",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "publishedAt": "2026-12-23T15:29:00Z",
+      "processed_at": "2026-12-24T23:57:02.142492+00:00"
     }
   ],
-  "lastUpdated": "2026-12-24T19:49:13.899772+00:00",
+  "lastUpdated": "2026-12-24T23:57:02.142564+00:00",
   "source": "NewsAPI",
   "metadata": {
     "processed_by": "GitHub Actions",
