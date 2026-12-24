@@ -1,16 +1,56 @@
 {
   "status": "success",
-  "totalResults": 9,
+  "totalResults": 8,
   "articles": [
     {
-      "title": "Dirty Wrap is the latest in a string of Linux kernel vulnerabilities - Ars Technica",
+      "title": "Sonic Racing: CrossWorlds DLC ‘EVANGELION Pack’ launches January 13, 2027 - Gematsu",
       "source": {
-        "name": "Ars Technica"
+        "name": "Gematsu"
       },
-      "description": "The privilege escalation flaw dates back to December 2018....",
-      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "publishedAt": "2026-12-22T20:30:45Z",
-      "processed_at": "2026-12-23T23:59:08.957200+00:00"
+      "description": "Sonic Racing: CrossWorlds downloadable content “EVANGELION Pack” will launch on January 13, 2027, SE...",
+      "url": "https://www.gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027",
+      "publishedAt": "2026-12-23T00:29:55Z",
+      "processed_at": "2026-12-24T05:51:41.616428+00:00"
+    },
+    {
+      "title": "The 6 things we want most from GTA 6 Online - PC Gamer",
+      "source": {
+        "name": "PC Gamer"
+      },
+      "description": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles....",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
+      "publishedAt": "2026-12-23T00:18:56Z",
+      "processed_at": "2026-12-24T05:51:41.616428+00:00"
+    },
+    {
+      "title": "\"2026 Is Gonna Be My Year\": 40 Painfully Relatable Memes About How It Actually Turned Out - Bored Panda",
+      "source": {
+        "name": "Boredpanda.com"
+      },
+      "description": "On December 31, 2025, millions of people welcomed the new year convinced that their lives were final...",
+      "url": "https://www.boredpanda.com/painfully-relatable-memes-about-how-2026-turned-out/",
+      "publishedAt": "2026-12-22T23:15:00Z",
+      "processed_at": "2026-12-24T05:51:41.616428+00:00"
+    },
+    {
+      "title": "Microsoft Isn’t Done Cutting Windows 11’s RAM Usage, With More Optimizations Coming In January 2027 Alongside Welcome Quality-Of-Life Improvements - Wccftech",
+      "source": {
+        "name": "Wccftech"
+      },
+      "description": "Microsoft will test further Windows 11 RAM usage reductions in January 2027, alongside ongoing impro...",
+      "url": "https://wccftech.com/microsoft-isnt-done-cutting-windows-11s-ram-usage-with-more-optimizations-coming-in-january-2027-alongside-welcome-quality-of-life-improvements/",
+      "publishedAt": "2026-12-22T22:00:19Z",
+      "processed_at": "2026-12-24T05:51:41.616428+00:00"
+    },
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month - TechCrunch",
+      "source": {
+        "name": "TechCrunch"
+      },
+      "description": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premiu...",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "publishedAt": "2026-12-22T21:13:30Z",
+      "processed_at": "2026-12-24T05:51:41.616428+00:00"
     },
     {
       "title": "Saber’s CEO talks unfiltered about Star Wars: Knights of the Old Republic remakes, their mysterious Jurassic Park game and more - Game File | Stephen Totilo",
@@ -20,7 +60,17 @@
       "description": "We even briefly discussed the future of SnowRunner....",
       "url": "https://www.gamefile.news/p/sabers-ceo-on-kotor-remake-jurassic-park-survival-turok",
       "publishedAt": "2026-12-22T19:48:46Z",
-      "processed_at": "2026-12-23T23:59:08.957200+00:00"
+      "processed_at": "2026-12-24T05:51:41.616428+00:00"
+    },
+    {
+      "title": "Epic’s Daniel Vogel Used AI GPT-Ada to Build an Impressive Unreal Engine 5.9 Recreation of Malé in Four Days After His GTA VI Claim Drew Flak - Wccftech",
+      "source": {
+        "name": "Wccftech"
+      },
+      "description": "Epic's Daniel Vogel put his GTA VI AI claim to the test, building an Unreal Engine 5.9 recreation of...",
+      "url": "https://wccftech.com/epic-daniel-vogel-ai-gpt-ada-male-maldives-gta-6/",
+      "publishedAt": "2026-12-22T19:45:00Z",
+      "processed_at": "2026-12-24T05:51:41.616428+00:00"
     },
     {
       "title": "60+ Of The Best Switch 1 & 2 Games Discounted In Nintendo's 'Play The Hits' Sale (North America) - Nintendo Life",
@@ -30,70 +80,10 @@
       "description": "Every game we scored 9/10 or higher...",
       "url": "https://www.nintendolife.com/guides/60plus-of-the-best-switch-1-and-2-games-discounted-in-nintendos-play-the-hits-sale-north-america",
       "publishedAt": "2026-12-22T19:41:17Z",
-      "processed_at": "2026-12-23T23:59:08.957200+00:00"
-    },
-    {
-      "title": "Microsoft Resolves Xbox Outage, Citing Server Issue - WSJ",
-      "source": {
-        "name": "The Wall Street Journal"
-      },
-      "description": "",
-      "url": "https://www.wsj.com/tech/microsoft-says-xbox-outage-taking-longer-than-expected-to-resolve-a1a201e8",
-      "publishedAt": "2026-12-22T19:22:00Z",
-      "processed_at": "2026-12-23T23:59:08.957200+00:00"
-    },
-    {
-      "title": "21 New Mountain Bikes and eMTBs That May Tempt You in 2027 - Pinkbike",
-      "source": {
-        "name": "Pinkbike.com"
-      },
-      "description": "Not too many tea leaves were harmed in the making of this article....",
-      "url": "https://www.pinkbike.com/news/22-new-bikes-and-ebikes-that-may-tempt-you-in-2027.html",
-      "publishedAt": "2026-12-22T19:08:19Z",
-      "processed_at": "2026-12-23T23:59:08.957200+00:00"
-    },
-    {
-      "title": "Adam Cole's Top 10 Games of 2026 - Giant Bomb",
-      "source": {
-        "name": "Giantbomb.com"
-      },
-      "description": "Adam Cole's Top 10 Games of 2026 - A guest list for GiantBomb.com's 2026 Game of the Year extravagan...",
-      "url": "https://giantbomb.com/articles/adam-coles-top-10-games-of-2026",
-      "publishedAt": "2026-12-22T19:00:00Z",
-      "processed_at": "2026-12-23T23:59:08.957200+00:00"
-    },
-    {
-      "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more - 9to5Mac",
-      "source": {
-        "name": "9to5Mac"
-      },
-      "description": "Apple has just released a revision to iOS 27.4 beta 1 and a variety of related updates. Here's what ...",
-      "url": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/",
-      "publishedAt": "2026-12-22T18:44:00Z",
-      "processed_at": "2026-12-23T23:59:08.957200+00:00"
-    },
-    {
-      "title": "You Probably Can't Marry Everyone In Fable (But You Can Try) - Game Informer",
-      "source": {
-        "name": "Gameinformer.com"
-      },
-      "description": "We spoke with the team at Playground Games about romance in Fable, who you can marry, and how many k...",
-      "url": "https://gameinformer.com/exclusive/2026/12/21/you-probably-cant-marry-everyone-in-fable-but-you-can-try",
-      "publishedAt": "2026-12-22T18:15:00Z",
-      "processed_at": "2026-12-23T23:59:08.957200+00:00"
-    },
-    {
-      "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026 - The Verge",
-      "source": {
-        "name": "The Verge"
-      },
-      "description": "Steam’s Winter Sale runs through January 4th, offering PC gamers a chance to save on everything from...",
-      "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
-      "publishedAt": "2026-12-22T17:49:44Z",
-      "processed_at": "2026-12-23T23:59:08.957200+00:00"
+      "processed_at": "2026-12-24T05:51:41.616428+00:00"
     }
   ],
-  "lastUpdated": "2026-12-23T23:59:08.957255+00:00",
+  "lastUpdated": "2026-12-24T05:51:41.616492+00:00",
   "source": "NewsAPI",
   "metadata": {
     "processed_by": "GitHub Actions",
