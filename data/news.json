@@ -1,7 +1,67 @@
 {
   "status": "success",
-  "totalResults": 9,
+  "totalResults": 10,
   "articles": [
+    {
+      "title": "BMW design team helps develop stair-climbing AI wheelchair - Fox News",
+      "source": {
+        "name": "Fox News"
+      },
+      "description": "PixelWerks says its AI electric wheelchair could climb stairs using robotic legs and LiDAR, reaching...",
+      "url": "https://www.foxnews.com/tech/bmw-design-team-helps-develop-stair-climbing-ai-wheelchair",
+      "publishedAt": "2026-12-26T12:01:10Z",
+      "processed_at": "2026-12-27T15:54:52.367805+00:00"
+    },
+    {
+      "title": "Car Nut Finds Hidden Muscle Car Stash, Takes Home Challenger R/Ts, 1970 GTX, '67 Nova SS, and More - autoevolution",
+      "source": {
+        "name": "autoevolution"
+      },
+      "description": "Five classic Mopars, one Chevy Super Sport, and one Pontiac Firebird should keep him occupied for a ...",
+      "url": "https://www.autoevolution.com/news/car-nut-finds-hidden-muscle-car-stash-takes-home-challenger-r-ts-1970-gtx-67-nova-ss-and-more-280427.html",
+      "publishedAt": "2026-12-26T11:10:03Z",
+      "processed_at": "2026-12-27T15:54:52.367805+00:00"
+    },
+    {
+      "title": "Another rumor claims Apple will change iPhone to cut costs - Cleveland.com",
+      "source": {
+        "name": "cleveland.com"
+      },
+      "description": "",
+      "url": "https://www.cleveland.com/news/2026/12/another-rumor-claims-apple-will-change-iphone-to-cut-costs.html",
+      "publishedAt": "2026-12-26T11:00:00Z",
+      "processed_at": "2026-12-27T15:54:52.367805+00:00"
+    },
+    {
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use - WIRED",
+      "source": {
+        "name": "Google News"
+      },
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeFRRVnF1X242WE9jTkdTeGtCU3BIV2duWUdVNzNQblJRN2RIbmZWOHFQM1Nld0FZa21WVTVRQXJPWmJQRmNYaXJ5aDZXRjk2OVJiTnhKWTJEWXVWb2o3T1RBVkdmRkh4UGlSelFPS0FyZHROejBzRUYyaFJYUTRDREhsRks5dUE5TS1aRXlDb1BCaWVxdFlSSHVtQnBnWEtSZklDRXIwc2ZPdw?oc=5",
+      "publishedAt": "2026-12-26T10:30:00Z",
+      "processed_at": "2026-12-27T15:54:52.367805+00:00"
+    },
+    {
+      "title": "Man pays cash for 5 items at a Walmart self checkout, then says a worker allegedly ran up and snatched his bag: ‘You didn’t pay for that’ - Yahoo",
+      "source": {
+        "name": "The Mary Sue"
+      },
+      "description": "A man says a Walmart worker snatched his bag and accused him of not paying after he bought five item...",
+      "url": "https://www.themarysue.com/man-pays-cash-for-5-items-at-a-walmart-self-checkout-then-says-a-worker-allegedly-ran-up-and-snatched-his-bag-you-didnt-pay-for-that/",
+      "publishedAt": "2026-12-26T04:15:00Z",
+      "processed_at": "2026-12-27T15:54:52.367805+00:00"
+    },
+    {
+      "title": "WeAreAllScrewed Is The Fallout Simulator You Wish We Didn’t Need - Hackaday",
+      "source": {
+        "name": "Hackaday"
+      },
+      "description": "Have you ever wondered what would happen if a nuke went off near you? The math behind calculating th...",
+      "url": "https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/",
+      "publishedAt": "2026-12-26T03:00:00Z",
+      "processed_at": "2026-12-27T15:54:52.367805+00:00"
+    },
     {
       "title": "Japanese game creators discuss 2027 ambitions - Gematsu",
       "source": {
@@ -10,7 +70,27 @@
       "description": "Famitsu has published the 2027 edition of its annual end-of-year interviews with Japanese game creat...",
       "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions",
       "publishedAt": "2026-12-26T01:27:49Z",
-      "processed_at": "2026-12-27T08:21:31.113865+00:00"
+      "processed_at": "2026-12-27T15:54:52.367805+00:00"
+    },
+    {
+      "title": "The 25 Best Switch 2 Games - Polygon.com",
+      "source": {
+        "name": "Polygon"
+      },
+      "description": "The best Nintendo Switch 2 games include Zelda: Ocarina of Time, Fire Emblem: Fortune's Weave, and p...",
+      "url": "https://www.polygon.com/best-switch-2-games-december-2026/",
+      "publishedAt": "2026-12-26T00:24:00Z",
+      "processed_at": "2026-12-27T15:54:52.367805+00:00"
+    },
+    {
+      "title": "AI agents go into a dangerous meltdown over minor hurdles like a broken page or link - Yahoo Tech",
+      "source": {
+        "name": "Digital Trends"
+      },
+      "description": "As per Cornell research, something as simple as a broken web page or a link can trigger these AI mod...",
+      "url": "https://www.digitaltrends.com/computing/ai-agents-go-into-a-dangerous-meltdown-over-something-as-simple-as-a-broken-page-or-link/",
+      "publishedAt": "2026-12-25T23:53:04Z",
+      "processed_at": "2026-12-27T15:54:52.367805+00:00"
     },
     {
       "title": "Which Windows Laptop Is The Equivalent To The M6 MacBook Pro? - BGR",
@@ -20,80 +100,10 @@
       "description": "If you like the look of Apple's latest MacBook Pro but don't want to jump into Apple's ecosystem jus...",
       "url": "https://www.bgr.com/2353573/windows-laptop-equivalent-to-m6-macbook-pro/",
       "publishedAt": "2026-12-25T23:47:00Z",
-      "processed_at": "2026-12-27T08:21:31.113865+00:00"
-    },
-    {
-      "title": "Bethesda First-Person Shooter Free for 24 Hours - ComicBook.com",
-      "source": {
-        "name": "ComicBook.com"
-      },
-      "description": "A Bethesda first-person shooter game is free to download and keep, but only for roughly the next 24 ...",
-      "url": "http://comicbook.com/gaming/news/bethesda-free-game-first-person-shooter-december-25/",
-      "publishedAt": "2026-12-25T23:02:40Z",
-      "processed_at": "2026-12-27T08:21:31.113865+00:00"
-    },
-    {
-      "title": "I stopped using online PDF websites thanks to this free and offline open source alternative - Android Police",
-      "source": {
-        "name": "Android Police"
-      },
-      "description": "Working with PDFs is no longer frustating...",
-      "url": "https://www.androidpolice.com/pdf-edit-merge-paperknife-open-source-app/",
-      "publishedAt": "2026-12-25T22:00:10Z",
-      "processed_at": "2026-12-27T08:21:31.113865+00:00"
-    },
-    {
-      "title": "I ditched Chrome for this 5MB browser; it launches instantly and blocks ads - Android Police",
-      "source": {
-        "name": "Android Police"
-      },
-      "description": "Everyone knows about Chrome's poor resource management. For those like me who just want a full-featu...",
-      "url": "https://www.androidpolice.com/via-lightweight-android-browser-chrome-comparison/",
-      "publishedAt": "2026-12-25T20:00:10Z",
-      "processed_at": "2026-12-27T08:21:31.113865+00:00"
-    },
-    {
-      "title": "MMORPG 2026 GOTY Awards - Most Improved MMO - MMORPG.com",
-      "source": {
-        "name": "MMORPG.com"
-      },
-      "description": "",
-      "url": "https://www.mmorpg.com/awards/mmorpg-2026-goty-awards-most-improved-mmo-2000139560",
-      "publishedAt": "2026-12-25T20:00:00Z",
-      "processed_at": "2026-12-27T08:21:31.113865+00:00"
-    },
-    {
-      "title": "SEGA Nintendo Switch 2 and Switch holiday 2026 sale live with Etrian Odyssey, Yakuza, and more at new low prices - Nintendo Everything",
-      "source": {
-        "name": "Nintendoeverything.com"
-      },
-      "description": "SEGA discounted a bunch of Nintendo Switch 2 and Switch games on sale as part of a 2026 holiday sale...",
-      "url": "https://nintendoeverything.com/sega-nintendo-switch-2-and-switch-2026-holiday-sale-live-with-etrian-odyssey-yakuza-and-more-at-new-low-prices/",
-      "publishedAt": "2026-12-25T19:23:08Z",
-      "processed_at": "2026-12-27T08:21:31.113865+00:00"
-    },
-    {
-      "title": "I switched my Pixel's notification badges from dots to numbers for a week; here's why I'm going back - Android Police",
-      "source": {
-        "name": "Android Police"
-      },
-      "description": "Sometimes knowing less is as beneficial...",
-      "url": "https://www.androidpolice.com/i-ditched-pixel-notification-dots-for-a-week-and-im-going-back/",
-      "publishedAt": "2026-12-25T18:00:10Z",
-      "processed_at": "2026-12-27T08:21:31.113865+00:00"
-    },
-    {
-      "title": "Poll: What Was Your Favourite Game of Christmas 2006? - Time Extension",
-      "source": {
-        "name": "Timeextension.com"
-      },
-      "description": "Zelda? Gears? Final Fantasy? Or something else?...",
-      "url": "https://www.timeextension.com/news/2026/12/poll-what-was-your-favourite-game-of-christmas-2006",
-      "publishedAt": "2026-12-25T18:00:00Z",
-      "processed_at": "2026-12-27T08:21:31.113865+00:00"
+      "processed_at": "2026-12-27T15:54:52.367805+00:00"
     }
   ],
-  "lastUpdated": "2026-12-27T08:21:31.113926+00:00",
+  "lastUpdated": "2026-12-27T15:54:52.367877+00:00",
   "source": "NewsAPI",
   "metadata": {
     "processed_by": "GitHub Actions",
