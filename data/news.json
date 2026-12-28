@@ -1,7 +1,77 @@
 {
   "status": "success",
-  "totalResults": 9,
+  "totalResults": 10,
   "articles": [
+    {
+      "title": "70 Hilarious Posts That Capture The Quirks Of NYC Hipster Culture - Bored Panda",
+      "source": {
+        "name": "Boredpanda.com"
+      },
+      "description": "I'd love to visit New York. The city just appears to be one of the few cities in the world that have...",
+      "url": "https://www.boredpanda.com/new-york-hipsters-funny-posts/",
+      "publishedAt": "2026-12-27T07:52:29Z",
+      "processed_at": "2026-12-28T07:48:32.110063+00:00"
+    },
+    {
+      "title": "Marvelous reaffirms work on Rune Factory 6, teases Rune Factory 20th anniversary celebration - GoNintendo",
+      "source": {
+        "name": "Google News"
+      },
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSnFBdDZkc0lGSUJzOUNtdnJsS0taNnB0YlU1OXhCb3lzUHdSQkNXQXZ3M2V2QXNMbll2MGJlNTh0VVN2VWJWSnhnbTJUTFRLZ3Fvdm1kdWVRNlRYRzIxYkkzd3NmVHRfSkJ5TFRrUFY2aDhzTTFCQ2RuaTcxYW91cm8xelJ3QVN3R2Z4THZtdE5hZVU4Um1JTHlfMERiNjBXM2pReEVXQjRVVVM1dnNnOGI4QU1oMWRjTXQzLUF3?oc=5",
+      "publishedAt": "2026-12-27T05:39:05Z",
+      "processed_at": "2026-12-28T07:48:32.110063+00:00"
+    },
+    {
+      "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry - 9to5Mac",
+      "source": {
+        "name": "9to5Mac"
+      },
+      "description": "Belkin is now offering two new semi solid state batteries for your iPhone. There’s one 10,000mAh off...",
+      "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/",
+      "publishedAt": "2026-12-27T02:12:00Z",
+      "processed_at": "2026-12-28T07:48:32.110063+00:00"
+    },
+    {
+      "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery] - 9to5Google",
+      "source": {
+        "name": "9to5google.com"
+      },
+      "description": "A new leak reveals Samsung’s color choices for the upcoming Galaxy S27 Ultra along with the potentia...",
+      "url": "http://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
+      "publishedAt": "2026-12-27T02:05:00Z",
+      "processed_at": "2026-12-28T07:48:32.110063+00:00"
+    },
+    {
+      "title": "Gboard beat Samsung Keyboard on my Galaxy; I'm not switching back - Android Police",
+      "source": {
+        "name": "Android Police"
+      },
+      "description": "Five reasons Samsung Keyboard lost its spot on my Galaxy devices...",
+      "url": "https://www.androidpolice.com/gboard-beat-samsung-keyboard-on-my-galaxy-im-not-switching-back/",
+      "publishedAt": "2026-12-27T00:00:00Z",
+      "processed_at": "2026-12-28T07:48:32.110063+00:00"
+    },
+    {
+      "title": "Dentist Allows Patients To Trade Pokémon Cards For Root Canals - Kotaku",
+      "source": {
+        "name": "Kotaku"
+      },
+      "description": "Dr. David Ochoa, a Pokémon collector and dental hygienist out of central Mexico, has introduced an u...",
+      "url": "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
+      "publishedAt": "2026-12-26T22:59:08Z",
+      "processed_at": "2026-12-28T07:48:32.110063+00:00"
+    },
+    {
+      "title": "Microsoft Confirms No AI Was Used to Recreate the Classic Windows XP Bliss Wallpaper - Windows Central",
+      "source": {
+        "name": "Windows Central"
+      },
+      "description": "Utilizing frutiger aero design, Microsoft has recreated the iconic Windows XP wallpaper with a moder...",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-says-no-ai-was-used-in-recreated-iconic-windows-xp-bliss-wallpaper-for-windows-11-pays-tribute-to-original-photographer-charles-orear",
+      "publishedAt": "2026-12-26T22:09:51Z",
+      "processed_at": "2026-12-28T07:48:32.110063+00:00"
+    },
     {
       "title": "Steam Deck Sales Down an Estimated 76% in 2026 - TechPowerUp",
       "source": {
@@ -10,90 +80,30 @@
       "description": "It looks like 2026 was a rough year for Steam Deck sales. Linux gaming site Boiling Steam estimates ...",
       "url": "https://www.techpowerup.com/356139/steam-deck-sales-down-an-estimated-76-in-2026",
       "publishedAt": "2026-12-26T22:01:41Z",
-      "processed_at": "2026-12-28T00:41:30.779737+00:00"
+      "processed_at": "2026-12-28T07:48:32.110063+00:00"
     },
     {
-      "title": "\"Smooth\" unofficial Taskbar winning Windows 11 fans over at a fraction of the size - Neowin",
+      "title": "Early Design Docs Reveal The GoldenEye That Could Have Been - Kotaku",
       "source": {
-        "name": "Neowin"
+        "name": "Kotaku"
       },
-      "description": "",
-      "url": "https://www.neowin.net/news/smooth-unofficial-taskbar-winning-windows-11-fans-over-at-a-fraction-of-the-size/",
-      "publishedAt": "2026-12-26T17:47:53Z",
-      "processed_at": "2026-12-28T00:41:30.779737+00:00"
+      "description": "Without a clear sense of what a console shooter was capable of, or even the Nintendo 64's controller...",
+      "url": "https://kotaku.com/newly-uncovered-design-documents-reveal-that-goldeneye-007s-original-pitch-was-a-virtua-cop-knock-off-2001013703",
+      "publishedAt": "2026-12-26T21:54:12Z",
+      "processed_at": "2026-12-28T07:48:32.110063+00:00"
     },
     {
-      "title": "Moore Threads to unveil new gaming GPU next week with claimed 50x ray tracing performance - VideoCardz.com",
+      "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it - 9to5Mac",
       "source": {
-        "name": "Videocardz.com"
+        "name": "9to5Mac"
       },
-      "description": "Moore Threads previously announced a fourfold increase in memory capacity for Lushan. The company ha...",
-      "url": "https://videocardz.com/newz/moore-threads-to-unveil-new-gaming-gpu-next-week-with-claimed-50x-ray-tracing-performance",
-      "publishedAt": "2026-12-26T17:15:31Z",
-      "processed_at": "2026-12-28T00:41:30.779737+00:00"
-    },
-    {
-      "title": "You should 100% change these Android settings right now [Video] - 9to5Google",
-      "source": {
-        "name": "9to5google.com"
-      },
-      "description": "For whatever reason, Android, as customizable as it is, has a ton of settings disabled by default. Y...",
-      "url": "http://9to5google.com/2026/12/26/you-should-100-change-these-android-settings-right-now-video/",
-      "publishedAt": "2026-12-26T17:00:00Z",
-      "processed_at": "2026-12-28T00:41:30.779737+00:00"
-    },
-    {
-      "title": "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback - Polygon.com",
-      "source": {
-        "name": "Polygon"
-      },
-      "description": "The social-focused gameplay sections of 007 First Light gave IO Interactive some trouble before laun...",
-      "url": "https://www.polygon.com/007-first-light-development-overhaul/",
-      "publishedAt": "2026-12-26T16:36:33Z",
-      "processed_at": "2026-12-28T00:41:30.779737+00:00"
-    },
-    {
-      "title": "AMD Radeon VII owner finds protective film still on VRM thermal pads after seven years - VideoCardz.com",
-      "source": {
-        "name": "Videocardz.com"
-      },
-      "description": "The eBay buyer found blue protective film on the VRM thermal pads. The card still had its warranty s...",
-      "url": "https://videocardz.com/newz/amd-radeon-vii-owner-finds-protective-film-still-on-vrm-thermal-pads-after-seven-years",
-      "publishedAt": "2026-12-26T16:07:06Z",
-      "processed_at": "2026-12-28T00:41:30.779737+00:00"
-    },
-    {
-      "title": "Rockstar's latest trademark confirms GTA 6 Online is launching with a colossal new feature - GAMINGbible",
-      "source": {
-        "name": "Gamingbible.com"
-      },
-      "description": "GTA 6 Online is set to launch with a feature that took 10 years for GTA 5 to add!...",
-      "url": "https://www.gamingbible.com/news/rockstar-trademark-gta-6-online-role-play-709250-20261226",
-      "publishedAt": "2026-12-26T16:00:02Z",
-      "processed_at": "2026-12-28T00:41:30.779737+00:00"
-    },
-    {
-      "title": "The RPS Selection Box: Callum's bonus games of the year 2026 - Rock Paper Shotgun",
-      "source": {
-        "name": "Rock Paper Shotgun"
-      },
-      "description": "Callum's picks of the 2026 PC games that didn't quite make it into the RPS Advent Calendar....",
-      "url": "https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026",
-      "publishedAt": "2026-12-26T16:00:00Z",
-      "processed_at": "2026-12-28T00:41:30.779737+00:00"
-    },
-    {
-      "title": "The Key To Elden Ring's Near-Perfect Open World Isn't What You Think - Polygon.com",
-      "source": {
-        "name": "Polygon"
-      },
-      "description": "A new Elden Ring release takes as closer look at FromSoftware's world design and how the RPG develop...",
-      "url": "https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt/",
-      "publishedAt": "2026-12-26T15:30:17Z",
-      "processed_at": "2026-12-28T00:41:30.779737+00:00"
+      "description": "If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate......",
+      "url": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it/",
+      "publishedAt": "2026-12-26T21:45:00Z",
+      "processed_at": "2026-12-28T07:48:32.110063+00:00"
     }
   ],
-  "lastUpdated": "2026-12-28T00:41:30.779804+00:00",
+  "lastUpdated": "2026-12-28T07:48:32.110148+00:00",
   "source": "NewsAPI",
   "metadata": {
     "processed_by": "GitHub Actions",
