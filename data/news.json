@@ -1,89 +1,109 @@
 {
   "status": "success",
-  "totalResults": 8,
+  "totalResults": 10,
   "articles": [
     {
-      "title": "Intel Nova Lake Core Ultra 9 4970K BFC “28 Core & 144 MB” CPU Listed For Around £550 While Core Ultra 7 4870K BFC “24 Core & 144 MB” CPU Listed Around £390 - Wccftech",
+      "title": "The Elder Scrolls: A Legacy of Innovation - XBOX Wire",
+      "source": {
+        "name": "Xbox.com"
+      },
+      "description": "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original a...",
+      "url": "https://news.xbox.com/en-us/2026/12/28/the-elder-scrolls-a-legacy-of-innovation/",
+      "publishedAt": "2026-12-28T17:02:35Z",
+      "processed_at": "2026-12-29T18:34:40.196966+00:00"
+    },
+    {
+      "title": "NVIDIA’s RTX 3090 Compiles 1.46 Million Lines Of Linux Kernel Code In Just 0.57 Seconds, Nearly 49x Faster Than AMD’s EPYC CPU - Wccftech",
       "source": {
         "name": "Wccftech"
       },
-      "description": "Intel's Nova Lake Core Ultra Series 4 CPUs have been listed online, which include the Core Ultra 9 4...",
-      "url": "https://wccftech.com/intel-nova-lake-core-ultra-9-4970k-bfc-28-core-core-ultra-7-4870k-bfc-24-core-listed/",
-      "publishedAt": "2026-12-28T06:41:54Z",
-      "processed_at": "2026-12-29T10:31:42.562233+00:00"
+      "description": "An experimental CUDA-based C compiler lets NVIDIA's RTX 3090 compile 1.46 million lines of Linux ker...",
+      "url": "https://wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu/",
+      "publishedAt": "2026-12-28T15:48:43Z",
+      "processed_at": "2026-12-29T18:34:40.196966+00:00"
     },
     {
-      "title": "Classic Chrono Trigger Has Been Remastered on PC - DSOGaming",
-      "source": {
-        "name": "DSOGaming"
-      },
-      "description": "",
-      "url": "https://www.dsogaming.com/pc-ports/classic-chrono-trigger-has-been-remastered-on-pc/",
-      "publishedAt": "2026-12-28T06:03:02Z",
-      "processed_at": "2026-12-29T10:31:42.562233+00:00"
-    },
-    {
-      "title": "Hands-On: The Seiko Astron HAA001 And HAB013 Starry Sky Limited Editions - Fratello Watches",
-      "source": {
-        "name": "Fratellowatches.com"
-      },
-      "description": "✓ Seiko launches two new Astron models ✓ The HAA001 and HAB013 Starry Sky Limited Editions ✓ Solar-p...",
-      "url": "https://www.fratellowatches.com/hands-on-the-seiko-astron-haa001-and-hab013-starry-sky-limited-editions/",
-      "publishedAt": "2026-12-28T06:02:12Z",
-      "processed_at": "2026-12-29T10:31:42.562233+00:00"
-    },
-    {
-      "title": "Switch 2 Game Publisher PM Studios Says It's Convinced \"A Lot\" Of Its Partners To Avoid Game-Key Cards - Nintendo Life",
-      "source": {
-        "name": "Nintendo Life"
-      },
-      "description": "\"I thought it was really important that we did it right\"...",
-      "url": "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards",
-      "publishedAt": "2026-12-28T06:00:00Z",
-      "processed_at": "2026-12-29T10:31:42.562233+00:00"
-    },
-    {
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public - The Hacker News",
-      "source": {
-        "name": "Internet"
-      },
-      "description": "Halo took all hosted HaloPSA instances offline after a researcher published an exploit that allows r...",
-      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "publishedAt": "2026-12-28T03:49:00Z",
-      "processed_at": "2026-12-29T10:31:42.562233+00:00"
-    },
-    {
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks - The Hacker News",
-      "source": {
-        "name": "Internet"
-      },
-      "description": "Opening a crafted text file in terminal Vim on Unix-like systems could run commands as the user if m...",
-      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "publishedAt": "2026-12-28T03:04:00Z",
-      "processed_at": "2026-12-29T10:31:42.562233+00:00"
-    },
-    {
-      "title": "ASUS Walks Back \"Next-Generation Graphics Cards\" Promise for CES 2027 - TechPowerUp",
-      "source": {
-        "name": "Techpowerup.com"
-      },
-      "description": "We recently covered that ASUS had released a teaser promising \"next-generation graphics cards and po...",
-      "url": "https://www.techpowerup.com/356160/asus-walks-back-next-generation-graphics-cards-promise-for-ces-2027",
-      "publishedAt": "2026-12-28T00:18:50Z",
-      "processed_at": "2026-12-29T10:31:42.562233+00:00"
-    },
-    {
-      "title": "Analyst Predicts Sony Will \"Subsidize the Hell Out Of\" Early PS6 Hardware - TechPowerUp",
+      "title": "\"Ada Lovelace\" Unlocked: Modders Enable Disabled CUDA Cores on NVIDIA GeForce RTX 40-Series - TechPowerUp",
       "source": {
         "name": "Google News"
       },
       "description": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdTVqZmZTWUZIYmxtdVhQOUZxZXdYX3A5U1pYZWJSZ2pyc09sVjUyVHV5bi0zUnV3U1NfbUdaa2VqM2xUS2FJVmtYMXk0cXNXOHVtTF9kSXZaVm9yQzA1MDM4RV9zTmlycjVkOURqaUZFaFlMTjNqTDFDcVFYQUY5TFo2RVlEZE9xc25IVHRNcEszQWtqbm40WVYxOXAzS1N4SjByMlZVNmhmd9IBrwFBVV95cUxQdWNhYV9IMnJoVFpZVEJqc3pOUm8wYjY0Y1E4MVRKYTFkR0Jpb0lkZG9zWkRKWnBSWGtYWjY5N2ZBUUZnSzBFVTY0ZE5hbWZobzFjU3BwZFpJZ1l2d2hXWjBqYzFIVTRkSzhFYTNJSS1EZlhTb0hJUElqdkp1Qk1lQmRiZkVoemJhdjFSaV9zQmU3ckdjR2VyM1ByZ0hXZElDVmxzV0djOHlXSTFVUzBV?oc=5",
-      "publishedAt": "2026-12-28T00:13:50Z",
-      "processed_at": "2026-12-29T10:31:42.562233+00:00"
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN293bVE4Q2lPQnBDN0tNUHVSQkwzdzBkUFRZS21PZmNzcWMtc2F2YWQ5TGtVOEo1YUVaWnZab2xjZ0xkaEZxMERsemdnaWxMTDdNc25uMGNjNmp0V1VzenJuek83N2lGdHEzaEwyRGpST0swaVdxN0w4emE2cThTVkZPbGh2Q0VQMEpfZXhGVUlNZ0JKUFAyc1AwOHY0aTdBMnJWV2pwTjRBVlo0VWEtR3QzallKZzZZbzNzaURfTWbSAcYBQVVfeXFMUFZRMjZkVGd4VTgzUXVlNHJCTW1ZWHlhc29hRU5EX1REQnhyMmRxR3BfQ3JvZUFfVTJpX21mb3d2RW42VkdERV9QbDZjdnBWTmJIcU1uZ1pQRFJKeGY4c1VDTnk3ZVp5cU9jd0t5eUQxVUZkNmhHek00MDZIZ25hendxMm5TUDhlTjdYN2F2OE9TcGRqUUVLSTVlWVlHMUVTekd1R1FKWldZLXZydmhPRjhRckFjVXNjMWkxcVFtMHdwUU5zVHlB?oc=5",
+      "publishedAt": "2026-12-28T15:38:47Z",
+      "processed_at": "2026-12-29T18:34:40.196966+00:00"
+    },
+    {
+      "title": "‘GTA 6’ Is About To Patch A Widespread Player Complaint - Forbes",
+      "source": {
+        "name": "Forbes"
+      },
+      "description": "",
+      "url": "https://www.forbes.com/sites/paultassi/2026/12/28/gta-6-is-about-to-patch-a-widespread-player-complaint/",
+      "publishedAt": "2026-12-28T15:35:47Z",
+      "processed_at": "2026-12-29T18:34:40.196966+00:00"
+    },
+    {
+      "title": "Sony Updates PlayStation Privacy Policy To Retroactively Allow For The ‘Developing And Training’ Of AI, And Users Seemingly Can’t Opt Out - Kotaku",
+      "source": {
+        "name": "Kotaku"
+      },
+      "description": "PlayStation account-holders reportedly began receiving the updated Privacy Policy email on December ...",
+      "url": "https://kotaku.com/sony-updates-playstation-privacy-policy-to-retroactively-allow-for-the-developing-and-training-of-ai-and-users-seemingly-cant-opt-out-2001014144",
+      "publishedAt": "2026-12-28T15:00:02Z",
+      "processed_at": "2026-12-29T18:34:40.196966+00:00"
+    },
+    {
+      "title": "Jeff Grubb's Top 10+ Games of 2026 - Giant Bomb",
+      "source": {
+        "name": "Giantbomb.com"
+      },
+      "description": "Jeff Grubb's Top 10+ Games of 2026 - A list made for GiantBomb.com's 2026 Game of the Year extravaga...",
+      "url": "https://giantbomb.com/articles/jeff-grubbs-top-10-games-of-2026",
+      "publishedAt": "2026-12-28T15:00:00Z",
+      "processed_at": "2026-12-29T18:34:40.196966+00:00"
+    },
+    {
+      "title": "Microsoft to disable Exchange Online basic auth by default in January - BleepingComputer",
+      "source": {
+        "name": "BleepingComputer"
+      },
+      "description": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Onl...",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "publishedAt": "2026-12-28T14:39:18Z",
+      "processed_at": "2026-12-29T18:34:40.196966+00:00"
+    },
+    {
+      "title": "Free tool gets Windows 11 running on 23-year-old processors from the Windows XP era - TechSpot",
+      "source": {
+        "name": "TechSpot"
+      },
+      "description": "The tinkerers achieved the feat with a free tool called WinPOPBit, which got a big update over Chris...",
+      "url": "https://www.techspot.com/news/115125-free-tool-gets-windows-11-running-23-year.html",
+      "publishedAt": "2026-12-28T14:39:00Z",
+      "processed_at": "2026-12-29T18:34:40.196966+00:00"
+    },
+    {
+      "title": "Springville theater hosts 100-year celebration with BYU playoff game watch party - KSL News",
+      "source": {
+        "name": "Google News"
+      },
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQemx1bVNJWGJ4djRqNGt4cjZtcnUxa3lTMGlFVExYeDNCYzZBM29XZlpROUkxRlhfMmNpN1dvczFrbktvajA0dFo4c3RNYU5mbk5aSGNneUlYUjRKYnFVSEw0V0xCTWFXWUhmRUJtb0gyZ2V1bTNFR1ZrZ0ZMYmRzT1pPUlliVHNIaWpZbUVXc2J4bG52MGNFR3Y0M3gtWTBrLWN4X09kNkNHM0xvTmpwWlYteXk2RXJm?oc=5",
+      "publishedAt": "2026-12-28T14:32:21Z",
+      "processed_at": "2026-12-29T18:34:40.196966+00:00"
+    },
+    {
+      "title": "The Awakener: Battle Tendency now available for PS5 - Gematsu",
+      "source": {
+        "name": "Gematsu"
+      },
+      "description": "Hack-and-slash action RPG The Awakener: Battle Tendency is now available for PlayStation 5 via PlayS...",
+      "url": "https://www.gematsu.com/2026/12/the-awakener-battle-tendency-now-available-for-ps5",
+      "publishedAt": "2026-12-28T14:27:52Z",
+      "processed_at": "2026-12-29T18:34:40.196966+00:00"
     }
   ],
-  "lastUpdated": "2026-12-29T10:31:42.562305+00:00",
+  "lastUpdated": "2026-12-29T18:34:40.197026+00:00",
   "source": "NewsAPI",
   "metadata": {
     "processed_by": "GitHub Actions",
