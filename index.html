@@ -1,335 +1,117 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SiMLeng Website</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> <!-- Font Awesome -->
-    <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel="icon" href="assets/images/favicon-16x16.png" type="image/x-icon">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maths and numerical methods tutoring | Dr Ruperto Bonet Chaple</title>
+<meta name="description" content="One-to-one online lessons in algebra, calculus, differential equations and numerical methods with Dr Ruperto Pedro Bonet Chaple.">
+<style>
+:root{--bg:#fbfaf7;--card:#fff;--ink:#1c2430;--muted:#566072;--line:#e3ded3;--accent:#14546b;--on:#fff;--soft:#eaf2f4}
+@media (prefers-color-scheme:dark){:root{--bg:#11161d;--card:#19202a;--ink:#e8ecf2;--muted:#a9b3c2;--line:#2b3542;--accent:#7cc4da;--on:#0d1117;--soft:#172a33}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+a{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;padding-top:18px;font-size:15px}
+nav div{display:flex;flex-wrap:wrap;gap:16px}
+header{padding:48px 0 32px}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.15;margin:0 0 12px}
+h2{font-size:23px;margin:0 0 12px}
+.lead{font-size:19px;color:var(--muted);margin:0 0 24px}
+.btn{display:inline-block;padding:11px 18px;border-radius:8px;border:2px solid var(--accent);text-decoration:none;font-weight:600;margin:0 10px 10px 0}
+.btn.main{background:var(--accent);color:var(--on)}
+section{border-top:1px solid var(--line);padding:32px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.card h3{margin:0 0 4px;font-size:17px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.note{background:var(--soft);border-radius:10px;padding:14px 16px}
+table{border-collapse:collapse;width:100%;margin:12px 0}
+th,td{border-bottom:1px solid var(--line);text-align:left;padding:8px 6px;font-variant-numeric:tabular-nums}
+.math{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;overflow-wrap:anywhere}
+summary{cursor:pointer;font-weight:600}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--muted)}
+</style>
 </head>
 <body>
-    <nav class="top-nav">
-        <div class="logo">
-            <img src="assets/images/Book-NN-logo.jpeg" alt="Logo">
-        </div>
-        <div class="center-text">
-            SiMLeng
-        </div>
-	 <!-- 👤 Username shown after login -->
-	<div id="userNameDisplay" class="user-welcome hidden">
-	  <span data-i18n="welcome">Welcome</span>, <span id="displayUserName">Guest</span>
-	</div>
+<div class="wrap">
+<nav aria-label="Main">
+  <strong>Dr Ruperto Bonet Chaple</strong>
+  <div>
+    <a href="#lessons">Lessons</a>
+    <a href="#example">Free example</a>
+    <a href="https://sednabcn.github.io/ai-llm-blog">Blog</a>
+    <a href="https://sednabcn.github.io/">Research</a>
+  </div>
+</nav>
 
-        <div class="menu">
-	  <a href="pages/help.html" class="cta" id="helpLink" data-i18n="help">Help</a>	  
-	  <!-- Trigger Button -->
-	  <button class="login-button" onclick="openModal()" data-i18n="login">Login/Register</button>
-	  <button id="logoutButton" style="display: none;" data-i18n="logout">Logout</button>
-	  <!-- ✅ Add the flag toggle icon here -->
-	  <button id="languageToggle" class="lang-flag-btn" title="Change Language">🌐 🇺🇸</button>
-        </div>
+<main>
+<header>
+  <h1>Maths and numerical methods tutoring</h1>
+  <p class="lead">One-to-one online lessons with a PhD in Computational Mechanics. Learn how to solve a problem, and how to tell when the answer can be trusted.</p>
+  <a class="btn main" href="mailto:info@modelphysmat.com?subject=First%20lesson%20enquiry&amp;body=Course%20or%20exam%3A%0ATopics%20I%20find%20hard%3A%0ATimes%20that%20suit%20me%3A">Ask about a first lesson</a>
+  <a class="btn" href="#example">Try a free worked example</a>
+</header>
 
-	<!-- 👤 Avatar and Dropdown M enu -->
-	<div class="avatar-container" style="display: none;">
-	  <div class="avatar" id="userAvatar">U</div>
+<section id="lessons">
+  <h2>What I teach</h2>
+  <div class="grid">
+    <div class="card"><h3>Algebra</h3><p>Equations, functions and the methods later topics rely on.</p></div>
+    <div class="card"><h3>Calculus</h3><p>Differentiation, integration and what they mean in practice.</p></div>
+    <div class="card"><h3>Differential equations</h3><p>Modelling change and solving ODEs by hand.</p></div>
+    <div class="card"><h3>Numerical methods</h3><p>Computing solutions, with Python where it helps.</p></div>
+  </div>
+</section>
 
-	  <div class="avatar-menu hidden" id="avatarMenu">
-	    <div class="avatar-info">
-	      <div id="avatarName">User</div>
-	      <div id="avatarRole">Role</div>
-	    </div>
-	    <ul class="avatar-actions">
-	      <li onclick="openProfile()">👤 Profile</li>
-	      <li onclick="openSettings()">⚙️ Settings</li>
-	      <li id="upgradeOption" onclick="upgradePlan()">💳 Upgrade Plan</li>
-	       <li><a href="pages/help.html">❓ Help</a></li>
-	      <li onclick="logout()">🚪 Logout</li>
-	    </ul>
-	  </div>
-	</div>
+<section>
+  <h2>How it works</h2>
+  <ol>
+    <li>Email me your course or exam, the topics you find hard and when you are free.</li>
+    <li>I reply to say whether I can help, with my current rate.</li>
+    <li>In the first lesson we work through your own problems and agree what to do next.</li>
+  </ol>
+  <p class="note"><strong>Under 18?</strong> A parent or guardian should contact me and arrange the lessons.</p>
+</section>
 
-    </nav>
-    
- <!-- Login Modal (Global) -->
- <div id="authModal" class="modal-overlay">
-    <div class="auth-container">
-      <span class="close" onclick="closeModal()">&times;</span>
-      
-        <div class="auth-body">
+<section id="example">
+  <h2>Free worked example: when a numerical answer goes wrong</h2>
+  <p>Solve this with Euler's method and estimate y at t = 0.2.</p>
+  <div class="math">dy/dt = -15y, &nbsp; y(0) = 1 &nbsp; (exact solution: y = e^(-15t))</div>
+  <p>Euler's method takes steps of size h:</p>
+  <div class="math">y(n+1) = y(n) + h(-15 y(n)) = (1 - 15h) y(n)</div>
+  <table>
+    <thead><tr><th>Step size h</th><th>Factor 1 - 15h</th><th>Steps</th><th>Estimate of y(0.2)</th></tr></thead>
+    <tbody>
+      <tr><td>0.2</td><td>-2</td><td>1</td><td>-2.000</td></tr>
+      <tr><td>0.1</td><td>-0.5</td><td>2</td><td>0.250</td></tr>
+      <tr><td>0.05</td><td>0.25</td><td>4</td><td>0.004</td></tr>
+      <tr><td colspan="3">Exact value, e^(-3)</td><td>0.050</td></tr>
+    </tbody>
+  </table>
+  <p>The true solution stays positive and decays. With h = 0.2 the estimate is negative, and each further step would double its size. The method is stable only if |1 - 15h| &lt; 1, so h must be below 2/15. A stable step is not automatically an accurate one: h = 0.05 is still far from the exact value.</p>
+  <details>
+    <summary>Your turn: what does the implicit Euler method give with h = 0.2?</summary>
+    <p>Implicit Euler uses the new value on the right: y(n+1) = y(n) - 15h y(n+1), so y(n+1) = y(n) / (1 + 15h). With h = 0.2 this gives 0.25. It is positive and stable, though still not very accurate.</p>
+  </details>
+</section>
 
-            <!-- Loading Indicator -->
-            <div class="loading" id="loadingIndicator">
-                <div class="spinner"></div>
-                <p>Processing...</p>
-            </div>
+<section>
+  <h2>In preparation: numerical methods and ODEs pack</h2>
+  <p>Worked problems, Python notebooks and tutor notes. It is not on sale yet. <a href="mailto:info@modelphysmat.com?subject=Numerical%20methods%20pack&amp;body=The%20topic%20I%20would%20most%20like%20covered%3A">Tell me what you would want in it</a>.</p>
+</section>
 
-            <!-- Alert Messages -->
-            <div id="alertContainer"></div>
+<section>
+  <h2>About me</h2>
+  <p>I am Dr Ruperto Pedro Bonet Chaple, an independent researcher in London with a PhD in Computational Mechanics. My research looks at when AI-assisted formula discovery can be trusted, which is also how I teach: check the answer, and know where it stops working.</p>
+  <p><a href="https://sednabcn.github.io/">See my research</a> · <a href="https://sednabcn.github.io/ai-llm-blog">Read the blog</a></p>
+</section>
+</main>
 
-            <!-- Toast Notification -->
-            <div id="toast" class="toast"></div>
-
-            <!-- Authentication Forms -->
-            <div id="authForms">
-		<div class="auth-tabs">
-                    <button class="tab-btn active" onclick="showTab(event, 'login')">Login</button>
-                    <button class="tab-btn" onclick="showTab(event, 'register')">Register</button>
-                </div>
-
-                <!-- Login Form -->
-                <div class="form-section active" id="loginFormElement">
-                    <form id="loginForm">
-                        <div class="form-group">
-                            <label for="loginEmail">Email Address</label>
-                            <input type="email" id="loginEmail" name="loginEmail" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="loginPassword">Password</label>
-                            <input type="password" id="loginPassword" name="loginPassword" required autocomplete="current-password">
-                        </div>
-                        <button type="submit" class="btn btn-primary">Sign In</button>
-			<div style="display: flex; justify-content: center;">
-                          <button type="button" class="btn-link" onclick="showForgotPassword()">Forgot Password?</button>
-			</div>
-			<div id="loginerrorMessage" style="display: none;"></div>
-                    </form>
-                </div>
-
-                <!-- Registration Form -->
-                <div class="form-section" id="registerFormElement">
-                    <form id="registerForm">
-                        <div class="form-group">
-                            <label for="registerName">Full Name</label>
-                            <input type="text" id="registerName" name="registerName" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="registerEmail">Email Address</label>
-                            <input type="email" id="registerEmail" name="registerEmail" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="registerPassword">Password</label>
-                            <input type="password" id="registerPassword" name="registerPassword" required minlength="6" autocomplete="new-password">
-                        </div>
-                        <div class="form-group">
-                            <label for="confirmPassword">Confirm Password</label>
-                            <input type="password" id="confirmPassword" name="confirmPassword" required autocomplete="new-password">
-                        </div>
-                        <!-- Role Selection -->
-                        <div class="role-selector">
-                            <label>Role</label>
-                            <div class="role-buttons">
-                                <button type="button" class="role-btn active" data-role="student">
-                                    <span class="icon">🎓</span>
-                                    Student
-                                </button>
-                                <button type="button" class="role-btn" data-role="math-tutor">
-                                    <span class="icon">👨‍🏫</span>
-                                    Math Tutor
-                                </button>
-                                <button type="button" class="role-btn" data-role="professional">
-                                    <span class="icon">💼</span>
-                                    Professional
-                                </button>
-                                <button type="button" class="role-btn" data-role="consultant">
-                                    <span class="icon">⭐</span>
-                                    Consultant
-                                </button>
-                            </div>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Create Account</button>
-			<div id="registererrorMessage" style="display: none;"></div>
-                    </form>
-                </div>
-
-                <!-- Forgot Password Form -->
-                <div class="form-section" id="forgotPasswordFormElement">
-                    <form id="forgotPasswordForm">
-                        <div class="back-button">
-                            <button type="button" class="btn-link" onclick="showTab(event, 'login')">&larr; Back to Login</button>
-                        </div>
-                        <h3 style="margin-bottom: 20px; text-align: center; color: #333;">Reset Password</h3>
-                        <div class="form-group">
-                            <label for="resetEmail">Email Address</label>
-                            <input type="email" id="resetEmail" name="resetEmail" required>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Send Reset Link</button>
-			<div id="forgoterrorMessage" style="display: none;"></div>
-                    </form>
-                </div>
-
-                <!-- Password Reset Confirmation -->
-                <div class="form-section" id="resetConfirmation">
-                    <div class="reset-confirmation">
-                        <h3>Password Reset Email Sent!</h3>
-                        <p>We've sent a password reset link to your email address. Please check your inbox and follow the instructions to reset your password.</p>
-                        <p><small>Didn't receive the email? Check your spam folder or try again in a few minutes.</small></p>
-                        <button type="button" class="btn btn-secondary" onclick="showTab(event, 'login')">Back to Login</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Profile Management (hidden by default) -->
-            <div class="form-section" id="profileFormElement">
-                <h3>Profile Management</h3>
-                <form id="profileForm">
-                    <div class="form-group">
-                        <label for="firstName">First Name</label>
-                        <input type="text" id="firstName" name="firstName">
-                    </div>
-                    <div class="form-group">
-                        <label for="lastName">Last Name</label>
-                        <input type="text" id="lastName" name="lastName">
-                    </div>
-                    <div class="form-group">
-                        <label for="phoneNumber">Phone Number</label>
-                        <input type="tel" id="phoneNumber" name="phoneNumber">
-                    </div>
-                    <div class="form-group">
-                        <label for="dateOfBirth">Date of Birth</label>
-                        <input type="date" id="dateOfBirth" name="dateOfBirth">
-                    </div>
-                    <div class="form-group">
-                        <label for="bio">Bio</label>
-                        <textarea id="bio" name="bio" rows="4" style="resize: vertical; font-family: inherit;"></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Update Profile</button>
-                    <button type="button" class="btn btn-secondary" onclick="showRoleDashboard()">Back to Dashboard</button>
-		    <div id="enhancederrorMessage" style="display: none;"></div>
-                </form>
-            </div> <!--end Profile-->
-	</div>    
-  </div>	
- </div>
- 
-    <!-- Welcome Banner (hidden by default) -->
-    <div class="ui-welcome-banner hidden" id="welcomeBanner">
-        <div class="ui-welcome-content">
-            <h3 id="welcomeMessage">🎓 Welcome back, User!</h3>
-            <p>Ready to continue your learning journey? Choose a service below to get started.</p>
-            <span class="user-role" id="userRole">Role: Student</span>
-        </div>
-    </div>
-
-    <!-- Header (Global) -->
-    <div class="header">
-        <h4>Empowering Education and Industry with Advanced Learning and AI</h4>
-    </div>
-    
-    <div class="advertising-news">
-      <h4>Latest in Maths Learning and AI</h4>
-      <p id="flushingText">
-	<span id="newsContent">Stay updated with the newest trends in education and technology!</span>
-	<a id="stopLink" href="#">Stop Flushing</a>
-      </p>
-      
-    </div>
-    
-    <!--Header End -->
-        <!-- Main Content Wrapper -->
-    <div class="content-wrapper">
-        <!-- Image Section with Service Matrix -->
-        <div class="image-container">
-	    <!--<div class="hero-header">
-               Welcome to SiMLeng
-            </div>-->
-       
-	    <img src="assets/images/home.jpeg" alt="Background Image" class="background-image">
-            <div class="service-matrix grid-5x3">
-                <div class="service-item tutoring active" id="service-1" onclick="Navigation.navigateToService(1)">
-                    <h3>Maths/Statistics Tutoring</h3>
-		    <p>Professional tutoring in various subjects. Interactive learning platform</p>
-                    <!--<p>Active Service</p>-->
-		  <div class="active-service">Active Service</div>
-                </div>
-                <div class="service-item ai-tech inactive" id="service-2">
-                  <h3>AI/Tech Solutions</h3>
-		  <!--<p>Cutting-edge technology solutions and AI/LLM implementations.</p>-->
-		  <!--<p>Advanced AI solutions and custom LLM integrations</p>-->
-		  <p> AI & LLMs Development</p>
-                  <!--<p><strong>Coming Soon</strong> </p>-->
-		   <div class="coming-soon">Coming Soon</div>
-                    <form class="signup-form" onsubmit="signUpForService(event, 2)">
-                        <!---<label for="email2">Get notified:</label>-->
-                        <input type="email" id="email2" name="email" placeholder="Enter your email" required>
-                        <button type="submit">Sign Up</button>
-                    </form>
-                </div>
-                <!-- Add more service items as needed -->
-		<div class="service-item client-services inactive" id="service-3">
-                  <h3>Client Services</h3>
-		     <p>Dedicated support and consultation services for all your needs. Personalized care guaranteed.</p>
-		     <div class="coming-soon">Get in Touch</div>
-                </div>
-		<div class="service-item solutions inactive" id="service-4">
-                    <h3>Custom Solutions</h3>
-                    <p>Tailored solutions for your business needs. Custom Apps and Integrations. Built for your workflow.</p> 
-                    
-		     <div class="coming-soon">Get Consultation</div>
-                </div>
-		<div class="service-item events inactive" id="service-5">
-                  <h3>Events</h3>
-		  <p>Expert event planning for workshops, networking, and corporate gatherings.</p>
-		     <div class="coming-soon">Learn more</div>
-                </div>
-            </div>
-          </div>
-        </div>
-	</div>
-
-        <!-- Other Content Below -->
-
- 
-
-	<!-- 🔐 Enhanced Login Modal -->
-	<div id="enhancedLoginModal" class="enhanced-login-modal modal-overlay" style="display: none;">
-	  <div class="enhanced-login-content">
-	    <div class="enhanced-login-header">
-	      <h3>🔐 Login Required</h3>
-	      <button class="enhanced-login-close-btn" onclick="closeEnhancedLoginModal()">×</button>
-	    </div>
-	    <div class="enhanced-login-body">
-	      <p class="enhanced-login-context">
-		To <strong id="actionDesc">perform this action</strong> in <strong id="serviceName">this service</strong>,
-		please log in or create an account.
-	      </p>
-	      <div class="enhanced-login-benefits">
-		<h4>✨ Why create an account?</h4>
-		<ul>
-		  <li>Access personalized tools and resources</li>
-		  <li>Save your progress and preferences</li>
-		  <li>Get priority support and updates</li>
-		  <li>Join our community of learners</li>
-		</ul>
-	      </div>
-	      <div class="enhanced-login-actions">
-		<button class="btn btn-primary" onclick="Auth.showLoginForm()">Log In</button>
-		<button class="btn btn-secondary" onclick="Auth.showRegisterForm()">Create Account</button>
-	      </div>
-	      <p class="enhanced-login-guest-option">
-		<a href="#" onclick="Navigation.handleGuestOption()">Continue browsing without account</a>
-	      </p>
-	    </div>
-	  </div>
-	</div>
-
-        <!-- Footer Section -->
-        <footer>
-          <div id="footer"></div>
-	  <script>
-            async function loadFooter() {
-              try {
-                const response = await fetch('footer.html');
-                const data = await response.text();
-                document.getElementById("footer").innerHTML = data;
-              } catch (error) {
-                console.error('Error loading footer:', error);
-              }
-            } 
-            loadFooter();
-          </script>
-        </footer>
-	
-        <script src="assets/js/scripts.js" defer></script> <!-- Your JavaScript file -->
+<footer>
+  <p>Contact: <a href="mailto:info@modelphysmat.com">info@modelphysmat.com</a></p>
+  <p>Privacy: this page has no accounts, forms or tracking scripts of its own. If you email me, I use your details only to reply and to arrange lessons. You can ask me to delete them.</p>
+</footer>
+</div>
 </body>
 </html>
