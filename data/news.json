@@ -1,99 +1,109 @@
 {
   "status": "success",
-  "totalResults": 9,
+  "totalResults": 10,
   "articles": [
     {
-      "title": "Latest Samsung Galaxy S27 Ultra rumors: Release timeline, key upgrades, camera changes - Mashable",
+      "title": "Rebekah Valentine’s Top 10 Games Of 2026 - Kotaku",
       "source": {
-        "name": "Mashable"
+        "name": "Kotaku"
       },
-      "description": "The new Samsung flagship is coming in early 2027....",
-      "url": "https://mashable.com/tech/samsung-galaxy-s27-ultra-latest-rumors-release-timeline-cameras-features",
-      "publishedAt": "2026-12-30T09:36:35Z",
-      "processed_at": "2026-12-31T10:18:23.852468+00:00"
+      "description": "Don't give up, skeleton...",
+      "url": "https://kotaku.com/rebekah-valentines-top-10-games-of-2026-2001014512",
+      "publishedAt": "2026-12-30T17:00:17Z",
+      "processed_at": "2026-12-31T18:27:46.954795+00:00"
     },
     {
-      "title": "I’m a tech editor – these are the 10 gadgets I can’t wait to get my hands on in 2027 - The Independent",
+      "title": "PlayStation Plus Free Games For January 2027 Revealed - GameSpot",
+      "source": {
+        "name": "GameSpot"
+      },
+      "description": "Kick off a new year on PS Plus with these free games....",
+      "url": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/",
+      "publishedAt": "2026-12-30T16:39:01Z",
+      "processed_at": "2026-12-31T18:27:46.954795+00:00"
+    },
+    {
+      "title": "A 300 Days-Later ‘Marathon’ Review: The Purely PvE Symbiosis Experience - Forbes",
+      "source": {
+        "name": "Forbes"
+      },
+      "description": "",
+      "url": "https://www.forbes.com/sites/paultassi/2026/12/30/a-300-days-later-marathon-review-the-purely-pve-symbiosis-experience/",
+      "publishedAt": "2026-12-30T16:31:45Z",
+      "processed_at": "2026-12-31T18:27:46.954795+00:00"
+    },
+    {
+      "title": "A ‘GTA 6’ Patch Made Something Players Already Hate Even Worse - Forbes",
+      "source": {
+        "name": "Forbes"
+      },
+      "description": "",
+      "url": "https://www.forbes.com/sites/paultassi/2026/12/30/a-gta-6-patch-made-something-players-already-hate-even-worse/",
+      "publishedAt": "2026-12-30T15:58:27Z",
+      "processed_at": "2026-12-31T18:27:46.954795+00:00"
+    },
+    {
+      "title": "iOS 27.4 hints at button change on future iPhone models - 9to5Mac",
+      "source": {
+        "name": "9to5Mac"
+      },
+      "description": "iOS 27.4 is currently available in beta, and leaker pdfu has discovered that it hints at a button ch...",
+      "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/",
+      "publishedAt": "2026-12-30T15:20:00Z",
+      "processed_at": "2026-12-31T18:27:46.954795+00:00"
+    },
+    {
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls - The Hacker News",
+      "source": {
+        "name": "Internet"
+      },
+      "description": "UniFi OS updates fix 10 flaws, including three critical bugs that could expose sensitive data or all...",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "publishedAt": "2026-12-30T15:07:00Z",
+      "processed_at": "2026-12-31T18:27:46.954795+00:00"
+    },
+    {
+      "title": "New iPhone 20 Pro leak signals an unexpected size change - 9to5Mac",
+      "source": {
+        "name": "9to5Mac"
+      },
+      "description": "Next year's iPhone 20 Pro will reportedly come with larger screens, but per a new leak, they might a...",
+      "url": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change/",
+      "publishedAt": "2026-12-30T14:58:00Z",
+      "processed_at": "2026-12-31T18:27:46.954795+00:00"
+    },
+    {
+      "title": "Inside White Dwarf 532 – The Legion of the Damned Return - Warhammer Community",
+      "source": {
+        "name": "Warhammer-community.com"
+      },
+      "description": "Get your first look inside January’s issue of the official Warhammer magazine....",
+      "url": "https://www.warhammer-community.com/articles/njrcff2c/inside-white-dwarf-532-the-legion-of-the-damned-return",
+      "publishedAt": "2026-12-30T14:57:35Z",
+      "processed_at": "2026-12-31T18:27:46.954795+00:00"
+    },
+    {
+      "title": "2026 In Miniatures - Warhammer Community",
+      "source": {
+        "name": "Warhammer-community.com"
+      },
+      "description": "Look back on an incredible 12 months in the Warhammer hobby with the Warhammer Yearbook 2026 – only ...",
+      "url": "https://www.warhammer-community.com/articles/vglbz6gf/2026-in-miniatures",
+      "publishedAt": "2026-12-30T14:22:09Z",
+      "processed_at": "2026-12-31T18:27:46.954795+00:00"
+    },
+    {
+      "title": "The 2026 Garage Grown Gear of the Year - BIKEPACKING.com",
       "source": {
         "name": "Google News"
       },
       "description": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUhpMGYyMEFNaFRvRUp2bURHS196dlZ5cXRJOUFBVU5VM2R0WmlGOGFkTnVQTUlidVNsLXJTcjNhaVQzOFpTZThScENHSHVBU3F1UjRzRWpfWXlLOUZEV2dYMHctdUVpcVFrSGVPeUlCaE4xQ052Nk1icFAyYWtpNFI2ZUU2NTIxR3pvSTkwMkFDdkpsX3RhSDRyMXI?oc=5",
-      "publishedAt": "2026-12-30T06:00:00Z",
-      "processed_at": "2026-12-31T10:18:23.852468+00:00"
-    },
-    {
-      "title": "9 USB-C Gadgets That Deserve A Spot In Your EDC Kit - SlashGear",
-      "source": {
-        "name": "SlashGear"
-      },
-      "description": "USB-C is a more common than uncommon innovation at this point, so be prepared with anything with the...",
-      "url": "https://www.slashgear.com/2355024/best-usb-c-gadgets-for-edc-kit/",
-      "publishedAt": "2026-12-30T01:30:00Z",
-      "processed_at": "2026-12-31T10:18:23.852468+00:00"
-    },
-    {
-      "title": "The Next Level: Video Game Adaptations Heading To Film & TV In 2027 And Beyond - Deadline",
-      "source": {
-        "name": "Deadline"
-      },
-      "description": "From Zelda and Sonic 4 to God of War and Assassin’s Creed, these video game movies and TV adaptation...",
-      "url": "http://deadline.com/2026/12/video-game-movies-tv-shows-2027-beyond-1237253275/",
-      "publishedAt": "2026-12-29T23:45:00Z",
-      "processed_at": "2026-12-31T10:18:23.852468+00:00"
-    },
-    {
-      "title": "Vital Scrims NA-East Leaderboard: Session 2 Trios Lobby 1 (2026-12-29) - Fortnite Tracker",
-      "source": {
-        "name": "Fortnite Tracker"
-      },
-      "description": "",
-      "url": "https://fortnitetracker.com/fortnite/events/scrims/153e5787-ec23-4966-bd8a-8a3b4996e740",
-      "publishedAt": "2026-12-29T22:37:28Z",
-      "processed_at": "2026-12-31T10:18:23.852468+00:00"
-    },
-    {
-      "title": "YouTuber Any Austin Responds To Criticism For Vibe-Coding App Used In GTA 6 Video - Kotaku",
-      "source": {
-        "name": "Kotaku"
-      },
-      "description": "The detail-oriented content creator has upset fans after stating that his GTA 6 app was Claude-coded...",
-      "url": "https://kotaku.com/youtuber-any-austin-responds-to-criticism-for-vibe-coding-app-used-in-gta-6-video-2001014458",
-      "publishedAt": "2026-12-29T22:00:32Z",
-      "processed_at": "2026-12-31T10:18:23.852468+00:00"
-    },
-    {
-      "title": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera - 9to5Google",
-      "source": {
-        "name": "9to5google.com"
-      },
-      "description": "After introducing in 2025, Google is removing Camera Coach from the Pixel 10 and Pixel 11 in January...",
-      "url": "http://9to5google.com/2026/12/29/pixel-10-11-camera-coach/",
-      "publishedAt": "2026-12-29T22:00:00Z",
-      "processed_at": "2026-12-31T10:18:23.852468+00:00"
-    },
-    {
-      "title": "Kenneth Shepard’s Top 10 Games Of 2026 - Kotaku",
-      "source": {
-        "name": "Kotaku"
-      },
-      "description": "Does the movie theater app on my phone count as a game?...",
-      "url": "https://kotaku.com/best-games-2026-saros-pokemon-pokopia-gta-6-2001014557",
-      "publishedAt": "2026-12-29T21:31:52Z",
-      "processed_at": "2026-12-31T10:18:23.852468+00:00"
-    },
-    {
-      "title": "GameCube Emulator Devs Criticized For Suddenly Relying On AI To Code 23-Year-Old Software - Kotaku",
-      "source": {
-        "name": "Kotaku"
-      },
-      "description": "The devs behind the Dolphin emulator responded to the controversy by explaining that their GenAI pol...",
-      "url": "https://kotaku.com/gamecube-emulator-devs-criticized-for-suddenly-relying-on-ai-to-code-23-year-old-software-2001014491",
-      "publishedAt": "2026-12-29T21:11:00Z",
-      "processed_at": "2026-12-31T10:18:23.852468+00:00"
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41a2w5UHFVUDNLTm9IV0g3aXpqREhwNUhhMWVhMGJtOXRGemNTMnIzdnhQMk9CYjFwWGRRQkJEU0QxZzF3RDBXTDZRaWgwWmRfSlZsdkExc0VUX1ZYTzhCR1R0TW03UWJfNG1ia1dHWThDZw?oc=5",
+      "publishedAt": "2026-12-30T14:05:52Z",
+      "processed_at": "2026-12-31T18:27:46.954795+00:00"
     }
   ],
-  "lastUpdated": "2026-12-31T10:18:23.852523+00:00",
+  "lastUpdated": "2026-12-31T18:27:46.954874+00:00",
   "source": "NewsAPI",
   "metadata": {
     "processed_by": "GitHub Actions",
