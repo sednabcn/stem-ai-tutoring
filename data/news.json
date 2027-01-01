@@ -1,99 +1,109 @@
 {
   "status": "success",
-  "totalResults": 9,
+  "totalResults": 10,
   "articles": [
     {
-      "title": "Downtown Seattle high-rise office tower sells for less than half of prepandemic price - The Seattle Times",
+      "title": "Sonic Mania director reveals pitches after release, including \"world of Mania in a 3D playground\" - Nintendo Everything",
       "source": {
-        "name": "The Seattle Times"
+        "name": "Nintendoeverything.com"
       },
-      "description": "Spear Street Capital, a San Francisco real estate firm, bought it from Blackstone, which had paid $6...",
-      "url": "https://www.seattletimes.com/business/real-estate/u-s-bank%e2%81%a0-center-fetches-256m-less-than-half-of-prepandemic-price/",
-      "publishedAt": "2026-12-31T16:02:00Z",
-      "processed_at": "2027-01-01T16:26:22.202728+00:00"
+      "description": "Sonic Mania director Christian Whitehead has revealed what the team pitched following the title’s re...",
+      "url": "https://nintendoeverything.com/sonic-mania-director-reveals-pitches-after-release-including-world-of-mania-in-a-3d-playground/",
+      "publishedAt": "2026-12-31T21:04:12Z",
+      "processed_at": "2027-01-01T22:34:22.762607+00:00"
     },
     {
-      "title": "Warhammer Miniature of the Year 2026 – The winners revealed - Warhammer Community",
+      "title": "Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings - Kotaku",
       "source": {
-        "name": "Warhammer-community.com"
+        "name": "Kotaku"
       },
-      "description": "Take a look at your top picks from 2026....",
-      "url": "https://www.warhammer-community.com/articles/ziurtrih/warhammer-miniature-of-the-year-2026-the-winners-revealed",
-      "publishedAt": "2026-12-31T14:57:35Z",
-      "processed_at": "2027-01-01T16:26:22.202728+00:00"
+      "description": "The pirated version of the Steam indie game Antopolis: The Ant Colony Simulator sounds like somethin...",
+      "url": "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289",
+      "publishedAt": "2026-12-31T19:00:14Z",
+      "processed_at": "2027-01-01T22:34:22.762607+00:00"
     },
     {
-      "title": "South Dakota Dealer Sells 1986 Pontiac Firebird Trans Am WS6 Time Capsule for $25,000 - autoevolution",
+      "title": "HBO Max, Paramount+ subscribers can now access select shows from both streamers - 9to5Mac",
+      "source": {
+        "name": "9to5Mac"
+      },
+      "description": "HBO Max and Paramount+ will eventually merge, and as a first step, select shows from each streaming ...",
+      "url": "https://9to5mac.com/2026/12/31/hbo-max-paramount-subscribers-can-now-access-select-shows-from-both-streamers/",
+      "publishedAt": "2026-12-31T18:42:00Z",
+      "processed_at": "2027-01-01T22:34:22.762607+00:00"
+    },
+    {
+      "title": "‘GTA 6’ Is About To Patch A Widespread Player Complaint - Forbes",
+      "source": {
+        "name": "Forbes"
+      },
+      "description": "",
+      "url": "https://www.forbes.com/sites/paultassi/2026/12/31/gta-6-is-about-to-patch-a-widespread-player-complaint/",
+      "publishedAt": "2026-12-31T18:28:00Z",
+      "processed_at": "2027-01-01T22:34:22.762607+00:00"
+    },
+    {
+      "title": "20 Xbox Game Pass Titles To Get Excited About In 2027 - Pure Xbox",
+      "source": {
+        "name": "Pure Xbox"
+      },
+      "description": "Will you be resubbing in the new year?...",
+      "url": "https://www.purexbox.com/features/20-xbox-game-pass-titles-to-get-excited-about-in-2027",
+      "publishedAt": "2026-12-31T17:30:00Z",
+      "processed_at": "2027-01-01T22:34:22.762607+00:00"
+    },
+    {
+      "title": "I Think I Know the Secret to Having More Sex With My Boyfriend. It Involves Beating Our Greatest Addiction. - Slate",
+      "source": {
+        "name": "Slate Magazine"
+      },
+      "description": "We always end up back where we started....",
+      "url": "https://slate.com/advice/2026/12/sex-advice-frequency-technology-boyfriend.html",
+      "publishedAt": "2026-12-31T17:00:00Z",
+      "processed_at": "2027-01-01T22:34:22.762607+00:00"
+    },
+    {
+      "title": "23 Of The Funniest And Weirdest Finds From Online Marketplaces - Yahoo News Singapore",
+      "source": {
+        "name": "Knowyourmeme.com"
+      },
+      "description": "The mysteries and oddities of things that people try to sell online....",
+      "url": "https://trending.knowyourmeme.com/editorials/collections/23-of-the-funniest-and-weirdest-finds-from-online-marketplaces",
+      "publishedAt": "2026-12-31T17:00:00Z",
+      "processed_at": "2027-01-01T22:34:22.762607+00:00"
+    },
+    {
+      "title": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release - Eurogamer.net",
+      "source": {
+        "name": "Eurogamer.net"
+      },
+      "description": "Russia has declared Metro developer 4A Games an \"undesirable\" organisation, five weeks before Metro ...",
+      "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+      "publishedAt": "2026-12-31T16:57:30Z",
+      "processed_at": "2027-01-01T22:34:22.762607+00:00"
+    },
+    {
+      "title": "Apple Card is moving to Chase soon, here’s what we know - 9to5Mac",
+      "source": {
+        "name": "9to5Mac"
+      },
+      "description": "Apple Card moves from Goldman Sachs to Chase in 24 months. Here's what changes for users and why Gol...",
+      "url": "https://9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know/",
+      "publishedAt": "2026-12-31T16:08:00Z",
+      "processed_at": "2027-01-01T22:34:22.762607+00:00"
+    },
+    {
+      "title": "The Best Video Game Moments Of 2026 - Kotaku",
       "source": {
         "name": "Google News"
       },
       "description": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWHRUUHZ2elBXaEYxQVRjV2t0ZEpiNDA3WUFnWHVfci00b251LUtKRE1ZRlZJNHA5NXRTcGFiR0dfUy1PYWN3bzRwM25zVmtiRjNuTG9PM2ZwMXY5Vm5xVVFfUmVKNkRxakRrdnNXUTNtM21Md2JiOTdrWmJMSkRNMnlTOTlKZUlUSzF1WUV6QWI1U0xZZTQ4cFZVOU9MR21XQXNGaTJHUFZkOHZqa0RsOWQ2ekIyemxOOE9Hb01OVEpmUTBfa3k5TWVR?oc=5",
-      "publishedAt": "2026-12-31T14:34:50Z",
-      "processed_at": "2027-01-01T16:26:22.202728+00:00"
-    },
-    {
-      "title": "10 worst passwords of 2026 revealed. Is yours on the list? - Fox News",
-      "source": {
-        "name": "Fox News"
-      },
-      "description": "NordPass's eighth annual report found \"123456\" topping the world's most common passwords again, with...",
-      "url": "https://www.foxnews.com/tech/10-worst-passwords-2026-revealed-yours-list",
-      "publishedAt": "2026-12-31T14:28:54Z",
-      "processed_at": "2027-01-01T16:26:22.202728+00:00"
-    },
-    {
-      "title": "New T’au Empire Supreme Commander spearheads the Great Expansion - Warhammer Community",
-      "source": {
-        "name": "Warhammer-community.com"
-      },
-      "description": "New battlesuits, updated classics, and more revealed for Warhammer 40,000....",
-      "url": "https://www.warhammer-community.com/articles/jcdkabik/new-tau-empire-supreme-commander-spearheads-the-great-expansion",
-      "publishedAt": "2026-12-31T13:02:24Z",
-      "processed_at": "2027-01-01T16:26:22.202728+00:00"
-    },
-    {
-      "title": "NYC dog owner’s frying egg on scorching sidewalk video gets repair crew scrambling after his pup burned paws - New York Post",
-      "source": {
-        "name": "New York Post"
-      },
-      "description": "Turns out you have to break a few eggs to get things done in the city....",
-      "url": "https://nypost.com/2026/12/31/us-news/nyc-dog-owners-frying-egg-on-scorching-sidewalk-video-gets-repair-crew-scrambling/",
-      "publishedAt": "2026-12-31T12:00:00Z",
-      "processed_at": "2027-01-01T16:26:22.202728+00:00"
-    },
-    {
-      "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special - Eurogamer.net",
-      "source": {
-        "name": "Eurogamer.net"
-      },
-      "description": "So there you have it! GTA 6 is Eurogamer's game of the year. It's a stellar achievement: a video gam...",
-      "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
-      "publishedAt": "2026-12-31T11:49:10Z",
-      "processed_at": "2027-01-01T16:26:22.202728+00:00"
-    },
-    {
-      "title": "Activist hands out pepper spray after Jacky Liang killing as NYC’s Asian community remains on edge - New York Post",
-      "source": {
-        "name": "New York Post"
-      },
-      "description": "“I don’t know if this is going to help much, but at least it’s something. We shouldn’t have to live ...",
-      "url": "https://nypost.com/2026/12/31/us-news/activist-hands-out-pepper-spray-after-jacky-liang-killing-as-nycs-asian-community-remains-on-edge/",
-      "publishedAt": "2026-12-31T11:30:00Z",
-      "processed_at": "2027-01-01T16:26:22.202728+00:00"
-    },
-    {
-      "title": "The Best Gadgets of December 2026 - Gizmodo",
-      "source": {
-        "name": "Gizmodo.com"
-      },
-      "description": "December brought us a wealth of quality tech products, like the Backbone Neo, Boox Palma 3 e-reader,...",
-      "url": "https://gizmodo.com/best-gadgets-december-2026-2000858234",
-      "publishedAt": "2026-12-31T11:00:55Z",
-      "processed_at": "2027-01-01T16:26:22.202728+00:00"
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CZGl2WEtLRGtMa0hHeVpHZkVZcjFuOEdBRVkxX0tLSkZnV29uTzNBTFI5R1BseFN2OHpJR2tOc3lkZVBwbEdBMklwOC1DNkVNSDFQdEJaTjNYcE53OUwzcExnOWtEUmJ6bjdjSWhmdnhLX2M?oc=5",
+      "publishedAt": "2026-12-31T16:00:39Z",
+      "processed_at": "2027-01-01T22:34:22.762607+00:00"
     }
   ],
-  "lastUpdated": "2027-01-01T16:26:22.202803+00:00",
+  "lastUpdated": "2027-01-01T22:34:22.762683+00:00",
   "source": "NewsAPI",
   "metadata": {
     "processed_by": "GitHub Actions",
