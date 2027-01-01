@@ -1,16 +1,86 @@
 {
   "status": "success",
-  "totalResults": 10,
+  "totalResults": 9,
   "articles": [
     {
-      "title": "19 Of The Biggest Games That Were Pronounced Dead Or Disappeared Forever In 2026 - Kotaku",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure - The Hacker News",
       "source": {
-        "name": "Kotaku"
+        "name": "Internet"
       },
-      "description": "From Anthem to Power Rangers, releases big and small bit the dust this year...",
-      "url": "https://kotaku.com/19-of-the-biggest-games-that-were-pronounced-dead-or-disappeared-forever-in-2026-2001014821",
-      "publishedAt": "2026-12-30T21:30:42Z",
-      "processed_at": "2027-01-01T00:02:41.147203+00:00"
+      "description": "Numa created HaloPSA tickets without logging in weeks before Halo2Shell went public, but Lupovis fou...",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "publishedAt": "2026-12-31T01:14:00Z",
+      "processed_at": "2027-01-01T07:54:54.861635+00:00"
+    },
+    {
+      "title": "New Mod Turns the PlayStation Portal Into an Android Handheld - TechPowerUp",
+      "source": {
+        "name": "Techpowerup.com"
+      },
+      "description": "Andy Nguyen may have walked away from the PS5 scene in September this year, but he clearly isn't don...",
+      "url": "https://www.techpowerup.com/356280/new-mod-turns-the-playstation-portal-into-an-android-handheld",
+      "publishedAt": "2026-12-31T01:06:44Z",
+      "processed_at": "2027-01-01T07:54:54.861635+00:00"
+    },
+    {
+      "title": "Big tech co-founder who is ‘treated like a messiah’ poised to be hit with lurid sex allegations - New York Post",
+      "source": {
+        "name": "New York Post"
+      },
+      "description": "Silicon Valley is being rocked by rumors of a new sex scandal threatening to engulf a co-founder at ...",
+      "url": "https://nypost.com/2026/12/30/tech/big-tech-co-founder-treated-like-a-messiah-poised-to-be-hit-with-lurid-sex-allegations/",
+      "publishedAt": "2026-12-30T22:22:00Z",
+      "processed_at": "2027-01-01T07:54:54.861635+00:00"
+    },
+    {
+      "title": "Gmail for Android gets big M3 Expressive settings redesign - 9to5Google",
+      "source": {
+        "name": "9to5google.com"
+      },
+      "description": "A quality-of-life update to Gmail for Android redesigns settings with Material 3 Expressive for a mo...",
+      "url": "http://9to5google.com/2026/12/30/gmail-settings-redesign-android/",
+      "publishedAt": "2026-12-30T22:03:00Z",
+      "processed_at": "2027-01-01T07:54:54.861635+00:00"
+    },
+    {
+      "title": "Samsung’s Galaxy Buds Pro Can Now Moonlight as Hearing Aids - Gizmodo",
+      "source": {
+        "name": "Gizmodo.com"
+      },
+      "description": "Samsung's hearing aid features are FDA-cleared and compatible with the Galaxy Buds 3 Pro and Galaxy ...",
+      "url": "https://gizmodo.com/samsung-galaxy-buds-pro-hearing-aids-2000858919",
+      "publishedAt": "2026-12-30T21:45:19Z",
+      "processed_at": "2027-01-01T07:54:54.861635+00:00"
+    },
+    {
+      "title": "The 20 Best And Most Antecipated Strategy Games For 2027 - Strategy and Wargaming",
+      "source": {
+        "name": "Strategyandwargaming.com"
+      },
+      "description": "After an amazing 2026 filled with new classics like Star Wars Zero Company, Dawn of War IV, and MENA...",
+      "url": "https://strategyandwargaming.com/2026/12/30/the-20-best-and-most-antecipated-strategy-games-for-2027/2/",
+      "publishedAt": "2026-12-30T21:44:33Z",
+      "processed_at": "2027-01-01T07:54:54.861635+00:00"
+    },
+    {
+      "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More - MacRumors",
+      "source": {
+        "name": "MacRumors"
+      },
+      "description": "Apple released a long list of new products in 2026, and it's looking like we could see even more new...",
+      "url": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/",
+      "publishedAt": "2026-12-30T21:43:59Z",
+      "processed_at": "2027-01-01T07:54:54.861635+00:00"
+    },
+    {
+      "title": "Amazon Games Continues Its MMO Exit, Shutting Down Community Efforts To Preserve New World - MMORPG.com",
+      "source": {
+        "name": "MMORPG.com"
+      },
+      "description": "",
+      "url": "https://www.mmorpg.com/news/amazon-games-continues-its-mmo-exit-shutting-down-community-efforts-to-preserve-new-world-2000139573",
+      "publishedAt": "2026-12-30T21:00:00Z",
+      "processed_at": "2027-01-01T07:54:54.861635+00:00"
     },
     {
       "title": "Highly celebrated California restaurant reveals closing date after 2-year run - New York Post",
@@ -20,90 +90,10 @@
       "description": "“We are truly heartbroken to say that our last service will be New Year’s Eve,” the restaurant annou...",
       "url": "https://nypost.com/2026/12/30/business/bay-area-favorite-sirene-in-oakland-to-close-new-years-eve/",
       "publishedAt": "2026-12-30T20:18:00Z",
-      "processed_at": "2027-01-01T00:02:41.147203+00:00"
-    },
-    {
-      "title": "The Galaxy S28 Ultra may finally offer an upgraded telephoto camera - GSMArena.com news - GSMArena.com",
-      "source": {
-        "name": "GSMArena.com"
-      },
-      "description": "Samsung is said to offer a 50MP 5x zoom camera on the S27 Ultra. Recent leaks suggest the upcoming G...",
-      "url": "https://www.gsmarena.com/the_galaxy_s28_ultra_may_finally_offer_an_upgraded_telephoto_camera-news-76115.php",
-      "publishedAt": "2026-12-30T19:09:02Z",
-      "processed_at": "2027-01-01T00:02:41.147203+00:00"
-    },
-    {
-      "title": "Google Kills AI Camera Coach Pixel Feature - Gizmodo",
-      "source": {
-        "name": "Gizmodo.com"
-      },
-      "description": "The AI-assisted Pixel Camera Coach feature \"saw limited use,\" so now it's heading to the Google Grav...",
-      "url": "https://gizmodo.com/pixel-camera-coach-feature-2000858846",
-      "publishedAt": "2026-12-30T18:45:52Z",
-      "processed_at": "2027-01-01T00:02:41.147203+00:00"
-    },
-    {
-      "title": "Pink Ranger Hacker Seizes Site Selling Hidden-Camera Videos - Gizmodo",
-      "source": {
-        "name": "Gizmodo.com"
-      },
-      "description": "Hacktivist Martha Root announced at 40C3 that she had seized a hidden-camera site, wiped 4.6 TB of v...",
-      "url": "https://gizmodo.com/pink-ranger-hacker-strikes-again-seizing-site-that-sold-secretly-filmed-videos-of-women-2000858911",
-      "publishedAt": "2026-12-30T18:30:39Z",
-      "processed_at": "2027-01-01T00:02:41.147203+00:00"
-    },
-    {
-      "title": "Apple Wallet’s Digital ID feature now more useful in these US states - 9to5Mac",
-      "source": {
-        "name": "9to5Mac"
-      },
-      "description": "Apple Wallet introduced a new Digital ID feature in iOS 26 that recently got a lot more useful in th...",
-      "url": "https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states/",
-      "publishedAt": "2026-12-30T18:26:00Z",
-      "processed_at": "2027-01-01T00:02:41.147203+00:00"
-    },
-    {
-      "title": "Games Of The Year 2026, According To Kotaku Readers - Kotaku",
-      "source": {
-        "name": "Kotaku"
-      },
-      "description": "Thank you for introducing me to 868-BACK and Endacopia, everyone!...",
-      "url": "https://kotaku.com/games-of-the-year-2026-according-to-kotaku-readers-2001014842",
-      "publishedAt": "2026-12-30T18:00:07Z",
-      "processed_at": "2027-01-01T00:02:41.147203+00:00"
-    },
-    {
-      "title": "PlayStation Plus January 2027 Free Games Lineup Officially Revealed - Polygon.com",
-      "source": {
-        "name": "Google News"
-      },
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQUdTeWxnZ0JldWJveUZHdGtrWElMVDZjZnNRWEdzUlcyVjBqcDVoanlOOG1uY1hlSXZGb1J3ekpJVk1KUjJoYkhQeHB0VkFickQzaUNKX0gtTW15aE5yZ3JndHQzX2tmUVE0UFIxcl9jeHo2ODlXNUpGay15dGxWTUdHX2c3WDVLRmJ3ZGRDVXlRWFp4aERDcg?oc=5",
-      "publishedAt": "2026-12-30T17:31:37Z",
-      "processed_at": "2027-01-01T00:02:41.147203+00:00"
-    },
-    {
-      "title": "iPhone attack code found on 2,000 websites, from banks to schools - The Next Web",
-      "source": {
-        "name": "The Next Web"
-      },
-      "description": "‘The reader sees a normal news page’, ReconX’s founder says of the iPhone attack code on Roll Call. ...",
-      "url": "https://thenextweb.com/news/roll-call-iphone-attack-code-darksword-2000-websites",
-      "publishedAt": "2026-12-30T17:11:46Z",
-      "processed_at": "2027-01-01T00:02:41.147203+00:00"
-    },
-    {
-      "title": "Queen’s Domain Creators Have a Bigger Plan Than Making a Sequel - Polygon.com",
-      "source": {
-        "name": "Polygon"
-      },
-      "description": "A Queen's Domain \"sequel\" may happen in a different form, as Freshly Baked Games envisions a shared ...",
-      "url": "https://www.polygon.com/queens-domain-sequel-plans/",
-      "publishedAt": "2026-12-30T17:11:40Z",
-      "processed_at": "2027-01-01T00:02:41.147203+00:00"
+      "processed_at": "2027-01-01T07:54:54.861635+00:00"
     }
   ],
-  "lastUpdated": "2027-01-01T00:02:41.147260+00:00",
+  "lastUpdated": "2027-01-01T07:54:54.861687+00:00",
   "source": "NewsAPI",
   "metadata": {
     "processed_by": "GitHub Actions",
